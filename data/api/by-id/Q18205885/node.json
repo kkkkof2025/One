@@ -18,6 +18,45 @@
         "quality_score": 59,
         "quality_version": 3,
         "review_status": "approved"
+      },
+      {
+        "title": "寄生性肿瘤",
+        "data_source": "nodes/Q247491.json",
+        "children_status": "pending",
+        "is_leaf": false,
+        "id": "Q247491",
+        "source_provider": "wikidata",
+        "source_relation": "subclass",
+        "source_url": "https://www.wikidata.org/wiki/Q247491",
+        "quality_score": 97,
+        "quality_version": 3,
+        "review_status": "approved"
+      },
+      {
+        "title": "致癌物質",
+        "data_source": "nodes/Q187661.json",
+        "children_status": "pending",
+        "is_leaf": false,
+        "id": "Q187661",
+        "source_provider": "wikidata",
+        "source_relation": "subclass",
+        "source_url": "https://www.wikidata.org/wiki/Q187661",
+        "quality_score": 97,
+        "quality_version": 3,
+        "review_status": "approved"
+      },
+      {
+        "title": "飲食與癌症的關係",
+        "data_source": "nodes/Q4117942.json",
+        "children_status": "pending",
+        "is_leaf": false,
+        "id": "Q4117942",
+        "source_provider": "wikidata",
+        "source_relation": "subclass",
+        "source_url": "https://www.wikidata.org/wiki/Q4117942",
+        "quality_score": 97,
+        "quality_version": 3,
+        "review_status": "approved"
       }
     ],
     "source_provider": "wikidata",
@@ -34,15 +73,16 @@
     ],
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-11-28T05:41:12Z",
-    "last_checked_at": "2026-11-28T05:41:12Z",
-    "last_fetch_source": "wikipedia",
+    "updated_at": "2026-11-29T04:49:30Z",
+    "last_checked_at": "2026-11-29T04:49:30Z",
+    "last_fetch_source": "wikidata",
     "last_fetch_sources": [
-      "wikipedia"
+      "wikidata"
     ],
     "source_checked": {
       "wikidata_api": "2026-11-27T05:59:22Z",
-      "wikipedia": "2026-11-28T05:41:12Z"
+      "wikipedia": "2026-11-28T05:41:12Z",
+      "wikidata": "2026-11-29T04:49:30Z"
     },
     "is_leaf": false,
     "source_no_children": {

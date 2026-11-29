@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:行为生态学",
+  "source": "nodes/行为生态学-86e74cf67c7e.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/行为生态学-86e74cf67c7e.json",
+  "legacy_children": "../../children/nodes/行为生态学-86e74cf67c7e.json"
+}

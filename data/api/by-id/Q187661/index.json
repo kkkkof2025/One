@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "Q187661",
+  "source": "nodes/Q187661.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/Q187661.json",
+  "legacy_children": "../../children/nodes/Q187661.json"
+}

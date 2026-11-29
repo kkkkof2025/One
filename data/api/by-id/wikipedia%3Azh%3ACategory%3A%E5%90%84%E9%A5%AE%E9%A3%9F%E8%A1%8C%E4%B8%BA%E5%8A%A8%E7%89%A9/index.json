@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:各饮食行为动物",
+  "source": "nodes/各饮食行为动物-32d2203f1ed7.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/各饮食行为动物-32d2203f1ed7.json",
+  "legacy_children": "../../children/nodes/各饮食行为动物-32d2203f1ed7.json"
+}

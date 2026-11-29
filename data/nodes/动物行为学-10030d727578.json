@@ -1,19 +1,175 @@
 {
   "id": "wikipedia:zh:Category:动物行为学",
   "title": "动物行为学",
-  "children_status": "pending",
-  "children": [],
+  "children_status": "loaded",
+  "children": [
+    {
+      "title": "各饮食行为动物",
+      "data_source": "nodes/各饮食行为动物-32d2203f1ed7.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:各饮食行为动物",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%90%84%E9%A5%AE%E9%A3%9F%E8%A1%8C%E4%B8%BA%E5%8A%A8%E7%89%A9",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "动机",
+      "data_source": "nodes/动机-0bf55367c58f.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:动机",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%8A%A8%E6%9C%BA",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "动物符号学",
+      "data_source": "nodes/动物符号学-9a8df8b37f44.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:动物符号学",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%8A%A8%E7%89%A9%E7%AC%A6%E5%8F%B7%E5%AD%A6",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "动物迁徙",
+      "data_source": "nodes/动物迁徙-a3e64cb09ecc.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:动物迁徙",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%8A%A8%E7%89%A9%E8%BF%81%E5%BE%99",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "動物行為學家",
+      "data_source": "nodes/動物行為學家-4f0509b0c065.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:動物行為學家",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%8B%95%E7%89%A9%E8%A1%8C%E7%82%BA%E5%AD%B8%E5%AE%B6",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "反射",
+      "data_source": "nodes/反射-65aae9bdf5b1.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:反射",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%8F%8D%E5%B0%84",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "各種類動物行為",
+      "data_source": "nodes/各種類動物行為-09d8f1909bf5.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:各種類動物行為",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%90%84%E7%A8%AE%E9%A1%9E%E5%8B%95%E7%89%A9%E8%A1%8C%E7%82%BA",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "神经行为学",
+      "data_source": "nodes/神经行为学-7f4ff00e66d9.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:神经行为学",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E7%A5%9E%E7%BB%8F%E8%A1%8C%E4%B8%BA%E5%AD%A6",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "行为生态学",
+      "data_source": "nodes/行为生态学-86e74cf67c7e.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:行为生态学",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E8%A1%8C%E4%B8%BA%E7%94%9F%E6%80%81%E5%AD%A6",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "飲食行為",
+      "data_source": "nodes/飲食行為-d3b89295ac83.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:飲食行為",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E9%A3%B2%E9%A3%9F%E8%A1%8C%E7%82%BA",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "鸟类习性",
+      "data_source": "nodes/鸟类习性-ae034ab311c8.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:鸟类习性",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E9%B8%9F%E7%B1%BB%E4%B9%A0%E6%80%A7",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    }
+  ],
   "source_provider": "wikipedia",
   "source_relation": "wikipedia_category",
   "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%8A%A8%E7%89%A9%E8%A1%8C%E4%B8%BA%E5%AD%A6",
   "source_page_id": 486569,
-  "quality_score": 75,
+  "quality_score": 89,
   "quality_reasons": [
     "external_id",
     "zh_label",
     "good_title_length",
-    "relation:wikipedia_category"
+    "relation:wikipedia_category",
+    "loaded",
+    "has_children"
   ],
   "quality_version": 3,
-  "review_status": "approved"
+  "review_status": "approved",
+  "updated_at": "2026-11-29T04:49:35Z",
+  "last_checked_at": "2026-11-29T04:49:35Z",
+  "last_fetch_source": "wikipedia",
+  "last_fetch_sources": [
+    "wikipedia"
+  ],
+  "source_checked": {
+    "wikipedia": "2026-11-29T04:49:35Z"
+  },
+  "is_leaf": false
 }

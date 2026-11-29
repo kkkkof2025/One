@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:动物迁徙",
+  "source": "nodes/动物迁徙-a3e64cb09ecc.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/动物迁徙-a3e64cb09ecc.json",
+  "legacy_children": "../../children/nodes/动物迁徙-a3e64cb09ecc.json"
+}

@@ -1,0 +1,23 @@
+{
+  "endpoint": "node",
+  "source": "nodes/动物符号学-9a8df8b37f44.json",
+  "node": {
+    "id": "wikipedia:zh:Category:动物符号学",
+    "title": "动物符号学",
+    "children_status": "pending",
+    "children": [],
+    "source_provider": "wikipedia",
+    "source_relation": "wikipedia_category",
+    "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%8A%A8%E7%89%A9%E7%AC%A6%E5%8F%B7%E5%AD%A6",
+    "source_page_id": 9476635,
+    "quality_score": 75,
+    "quality_reasons": [
+      "external_id",
+      "zh_label",
+      "good_title_length",
+      "relation:wikipedia_category"
+    ],
+    "quality_version": 3,
+    "review_status": "approved"
+  }
+}

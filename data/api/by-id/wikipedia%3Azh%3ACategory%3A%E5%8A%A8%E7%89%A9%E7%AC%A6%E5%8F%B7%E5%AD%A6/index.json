@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:动物符号学",
+  "source": "nodes/动物符号学-9a8df8b37f44.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/动物符号学-9a8df8b37f44.json",
+  "legacy_children": "../../children/nodes/动物符号学-9a8df8b37f44.json"
+}

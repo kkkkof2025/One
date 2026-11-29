@@ -1,0 +1,23 @@
+{
+  "endpoint": "node",
+  "source": "nodes/动物迁徙-a3e64cb09ecc.json",
+  "node": {
+    "id": "wikipedia:zh:Category:动物迁徙",
+    "title": "动物迁徙",
+    "children_status": "pending",
+    "children": [],
+    "source_provider": "wikipedia",
+    "source_relation": "wikipedia_category",
+    "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%8A%A8%E7%89%A9%E8%BF%81%E5%BE%99",
+    "source_page_id": 7490831,
+    "quality_score": 75,
+    "quality_reasons": [
+      "external_id",
+      "zh_label",
+      "good_title_length",
+      "relation:wikipedia_category"
+    ],
+    "quality_version": 3,
+    "review_status": "approved"
+  }
+}
