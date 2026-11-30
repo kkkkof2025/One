@@ -31877,5 +31877,174 @@
     },
     "max_sources_per_node": 1,
     "stop_reason": ""
+  },
+  {
+    "run_at": "2026-11-30T05:25:34Z",
+    "added_nodes": 6,
+    "total_nodes": 1546,
+    "requests": 5,
+    "scanned_nodes": 1693,
+    "candidate_nodes": 1533,
+    "unchanged_requests": 3,
+    "failed_requests": 0,
+    "end_nodes_marked": 0,
+    "end_node_count": 0,
+    "source_request_counts": {
+      "conceptnet": 1,
+      "wikidata": 2,
+      "wikipedia": 1,
+      "wikidata_api": 1
+    },
+    "source_outcome_counts": {
+      "conceptnet": {
+        "transient_error_requests": 1
+      },
+      "wikidata": {
+        "no_children_requests": 1,
+        "unchanged_requests": 1,
+        "children_returned_requests": 1,
+        "productive_requests": 1,
+        "added_nodes": 6
+      },
+      "wikipedia": {
+        "no_children_requests": 1,
+        "unchanged_requests": 1
+      },
+      "wikidata_api": {
+        "no_children_requests": 1,
+        "unchanged_requests": 1
+      }
+    },
+    "candidate_source_summary": {
+      "candidate_count": 1533,
+      "source_progress_counts": {
+        "4": 26,
+        "2": 62,
+        "1": 2,
+        "0": 1252,
+        "3": 191
+      },
+      "next_source_counts": {
+        "conceptnet": 278,
+        "wikidata": 2,
+        "wikipedia": 666,
+        "wikidata_api": 587
+      },
+      "available_next_source_counts": {
+        "conceptnet": 278,
+        "wikidata": 2,
+        "wikipedia": 666,
+        "wikidata_api": 587
+      },
+      "blocked_by_cooldown": 0,
+      "scheduler": "priority-source-round-robin-v1",
+      "source_diversity_enabled": true,
+      "request_limit": 5,
+      "selection_limit": 5,
+      "scheduled_source_counts": {
+        "conceptnet": 2,
+        "wikidata": 1,
+        "wikipedia": 1,
+        "wikidata_api": 1
+      },
+      "scheduled_candidates": [
+        {
+          "scan_key": "id:Q135741",
+          "title": "影子生物圈",
+          "next_source": "conceptnet",
+          "source_progress": 4,
+          "priority": 135.0,
+          "depth": 3
+        },
+        {
+          "scan_key": "id:Q182467",
+          "title": "可歸因風險",
+          "next_source": "wikidata",
+          "source_progress": 2,
+          "priority": 131.0,
+          "depth": 4
+        },
+        {
+          "scan_key": "id:Q183236",
+          "title": "单性生殖",
+          "next_source": "wikipedia",
+          "source_progress": 1,
+          "priority": 131.0,
+          "depth": 4
+        },
+        {
+          "scan_key": "id:Q18537",
+          "title": "生物质",
+          "next_source": "wikidata_api",
+          "source_progress": 0,
+          "priority": 131.0,
+          "depth": 4
+        },
+        {
+          "scan_key": "id:Q2993663",
+          "title": "人工意識",
+          "next_source": "conceptnet",
+          "source_progress": 4,
+          "priority": 135.0,
+          "depth": 3
+        }
+      ],
+      "next_run_preview": {
+        "scheduler": "priority-source-round-robin-v1",
+        "source_diversity_enabled": true,
+        "request_limit": 5,
+        "selection_limit": 5,
+        "scheduled_source_counts": {
+          "conceptnet": 2,
+          "wikidata": 1,
+          "wikipedia": 1,
+          "wikidata_api": 1
+        },
+        "scheduled_candidates": [
+          {
+            "scan_key": "id:Q135741",
+            "title": "影子生物圈",
+            "next_source": "conceptnet",
+            "source_progress": 4,
+            "priority": 135.0,
+            "depth": 3
+          },
+          {
+            "scan_key": "id:Q182467",
+            "title": "可歸因風險",
+            "next_source": "wikidata",
+            "source_progress": 2,
+            "priority": 131.0,
+            "depth": 4
+          },
+          {
+            "scan_key": "id:Q183236",
+            "title": "单性生殖",
+            "next_source": "wikipedia",
+            "source_progress": 1,
+            "priority": 131.0,
+            "depth": 4
+          },
+          {
+            "scan_key": "id:Q18537",
+            "title": "生物质",
+            "next_source": "wikidata_api",
+            "source_progress": 0,
+            "priority": 131.0,
+            "depth": 4
+          },
+          {
+            "scan_key": "id:Q2993663",
+            "title": "人工意識",
+            "next_source": "conceptnet",
+            "source_progress": 4,
+            "priority": 135.0,
+            "depth": 3
+          }
+        ]
+      }
+    },
+    "max_sources_per_node": 1,
+    "stop_reason": ""
   }
 ]
