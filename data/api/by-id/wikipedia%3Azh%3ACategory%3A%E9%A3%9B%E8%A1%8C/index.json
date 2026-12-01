@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:飛行",
+  "source": "nodes/飛行-5cbb7c0e8918.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/飛行-5cbb7c0e8918.json",
+  "legacy_children": "../../children/nodes/飛行-5cbb7c0e8918.json"
+}

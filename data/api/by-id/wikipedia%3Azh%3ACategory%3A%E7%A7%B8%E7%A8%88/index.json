@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:秸稈",
+  "source": "nodes/秸稈-a2e242e752f9.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/秸稈-a2e242e752f9.json",
+  "legacy_children": "../../children/nodes/秸稈-a2e242e752f9.json"
+}

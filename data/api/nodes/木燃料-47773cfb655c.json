@@ -1,0 +1,23 @@
+{
+  "endpoint": "node",
+  "source": "nodes/木燃料-47773cfb655c.json",
+  "node": {
+    "id": "wikipedia:zh:Category:木燃料",
+    "title": "木燃料",
+    "children_status": "pending",
+    "children": [],
+    "source_provider": "wikipedia",
+    "source_relation": "wikipedia_category",
+    "source_url": "https://zh.wikipedia.org/wiki/Category:%E6%9C%A8%E7%87%83%E6%96%99",
+    "source_page_id": 3818280,
+    "quality_score": 75,
+    "quality_reasons": [
+      "external_id",
+      "zh_label",
+      "good_title_length",
+      "relation:wikipedia_category"
+    ],
+    "quality_version": 3,
+    "review_status": "approved"
+  }
+}

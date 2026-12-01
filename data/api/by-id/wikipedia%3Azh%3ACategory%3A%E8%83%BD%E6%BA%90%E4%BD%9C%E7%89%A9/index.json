@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:能源作物",
+  "source": "nodes/能源作物-ba6c4924cce9.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/能源作物-ba6c4924cce9.json",
+  "legacy_children": "../../children/nodes/能源作物-ba6c4924cce9.json"
+}

@@ -1,0 +1,18 @@
+{
+  "endpoint": "children",
+  "source": "nodes/秸稈-a2e242e752f9.json",
+  "node": {
+    "title": "秸稈",
+    "children_count": 0,
+    "id": "wikipedia:zh:Category:秸稈",
+    "source_provider": "wikipedia",
+    "source_relation": "wikipedia_category",
+    "source_url": "https://zh.wikipedia.org/wiki/Category:%E7%A7%B8%E7%A8%88",
+    "children_status": "pending",
+    "quality_score": 75,
+    "quality_version": 3,
+    "review_status": "approved"
+  },
+  "children": [],
+  "child_count": 0
+}

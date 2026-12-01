@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:動力學",
+  "source": "nodes/動力學-54f44cfe5d94.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/動力學-54f44cfe5d94.json",
+  "legacy_children": "../../children/nodes/動力學-54f44cfe5d94.json"
+}

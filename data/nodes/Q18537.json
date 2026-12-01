@@ -1,28 +1,71 @@
 {
   "id": "Q18537",
   "title": "生物质",
-  "children_status": "pending",
-  "children": [],
+  "children_status": "loaded",
+  "children": [
+    {
+      "title": "木燃料",
+      "data_source": "nodes/木燃料-47773cfb655c.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:木燃料",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E6%9C%A8%E7%87%83%E6%96%99",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "秸稈",
+      "data_source": "nodes/秸稈-a2e242e752f9.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:秸稈",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E7%A7%B8%E7%A8%88",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "能源作物",
+      "data_source": "nodes/能源作物-ba6c4924cce9.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:能源作物",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E8%83%BD%E6%BA%90%E4%BD%9C%E7%89%A9",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    }
+  ],
   "source_provider": "wikidata",
   "source_relation": "subclass",
   "source_url": "https://www.wikidata.org/wiki/Q18537",
-  "quality_score": 97,
+  "quality_score": 100,
   "quality_reasons": [
     "qid",
     "zh_label",
     "good_title_length",
-    "relation:subclass"
+    "relation:subclass",
+    "loaded",
+    "has_children"
   ],
   "quality_version": 3,
   "review_status": "approved",
-  "updated_at": "2026-11-30T05:24:30Z",
-  "last_checked_at": "2026-11-30T05:24:30Z",
-  "last_fetch_source": "wikidata_api",
+  "updated_at": "2026-12-01T13:19:20Z",
+  "last_checked_at": "2026-12-01T13:19:20Z",
+  "last_fetch_source": "wikipedia",
   "last_fetch_sources": [
-    "wikidata_api"
+    "wikipedia"
   ],
   "source_checked": {
-    "wikidata_api": "2026-11-30T05:24:30Z"
+    "wikidata_api": "2026-11-30T05:24:30Z",
+    "wikipedia": "2026-12-01T13:19:20Z"
   },
   "source_no_children": {
     "wikidata_api": "2026-11-30T05:24:30Z"

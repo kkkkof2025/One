@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:速度",
+  "source": "nodes/速度-b5e06c8089b3.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/速度-b5e06c8089b3.json",
+  "legacy_children": "../../children/nodes/速度-b5e06c8089b3.json"
+}

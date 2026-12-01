@@ -3,29 +3,73 @@
   "source": "nodes/Q18537.json",
   "node": {
     "title": "生物质",
-    "children_count": 0,
+    "children_count": 3,
     "id": "Q18537",
     "source_provider": "wikidata",
     "source_relation": "subclass",
     "source_url": "https://www.wikidata.org/wiki/Q18537",
-    "children_status": "pending",
+    "children_status": "loaded",
     "is_leaf": false,
-    "quality_score": 97,
+    "quality_score": 100,
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-11-30T05:24:30Z",
-    "last_checked_at": "2026-11-30T05:24:30Z",
-    "last_fetch_source": "wikidata_api",
+    "updated_at": "2026-12-01T13:19:20Z",
+    "last_checked_at": "2026-12-01T13:19:20Z",
+    "last_fetch_source": "wikipedia",
     "last_fetch_sources": [
-      "wikidata_api"
+      "wikipedia"
     ],
     "source_no_children": {
       "wikidata_api": "2026-11-30T05:24:30Z"
     },
     "source_checked": {
-      "wikidata_api": "2026-11-30T05:24:30Z"
+      "wikidata_api": "2026-11-30T05:24:30Z",
+      "wikipedia": "2026-12-01T13:19:20Z"
     }
   },
-  "children": [],
-  "child_count": 0
+  "children": [
+    {
+      "title": "木燃料",
+      "children_count": 0,
+      "id": "wikipedia:zh:Category:木燃料",
+      "data_source": "nodes/木燃料-47773cfb655c.json",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E6%9C%A8%E7%87%83%E6%96%99",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "秸稈",
+      "children_count": 0,
+      "id": "wikipedia:zh:Category:秸稈",
+      "data_source": "nodes/秸稈-a2e242e752f9.json",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E7%A7%B8%E7%A8%88",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "能源作物",
+      "children_count": 0,
+      "id": "wikipedia:zh:Category:能源作物",
+      "data_source": "nodes/能源作物-ba6c4924cce9.json",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E8%83%BD%E6%BA%90%E4%BD%9C%E7%89%A9",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    }
+  ],
+  "child_count": 3
 }

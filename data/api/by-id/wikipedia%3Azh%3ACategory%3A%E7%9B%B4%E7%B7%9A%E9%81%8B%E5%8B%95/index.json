@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:直線運動",
+  "source": "nodes/直線運動-618af4906866.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/直線運動-618af4906866.json",
+  "legacy_children": "../../children/nodes/直線運動-618af4906866.json"
+}

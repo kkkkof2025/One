@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:懸浮",
+  "source": "nodes/懸浮-0150a631e220.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/懸浮-0150a631e220.json",
+  "legacy_children": "../../children/nodes/懸浮-0150a631e220.json"
+}

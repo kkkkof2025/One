@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:旋转",
+  "source": "nodes/旋转-36229cf72c02.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/旋转-36229cf72c02.json",
+  "legacy_children": "../../children/nodes/旋转-36229cf72c02.json"
+}
