@@ -1,6 +1,6 @@
 {
   "endpoint": "nextSchedule",
-  "generated_at": "2026-12-01T13:19:26Z",
+  "generated_at": "2026-12-02T19:25:24Z",
   "source": "getScanState.json",
   "request_limit": 5,
   "selection_limit": 5,
@@ -30,16 +30,16 @@
       "depth": 4
     },
     {
-      "scan_key": "id:Q18537",
-      "title": "生物质",
+      "scan_key": "id:Q185716",
+      "title": "有机肥",
       "next_source": "wikipedia",
       "source_progress": 1,
       "priority": 131.0,
       "depth": 4
     },
     {
-      "scan_key": "id:Q185716",
-      "title": "有机肥",
+      "scan_key": "id:Q1858805",
+      "title": "四級預防",
       "next_source": "wikidata_api",
       "source_progress": 0,
       "priority": 131.0,

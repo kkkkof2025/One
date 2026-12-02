@@ -232,17 +232,19 @@
       "quality_score": 97,
       "quality_version": 3,
       "review_status": "approved",
-      "updated_at": "2026-12-01T13:19:21Z",
-      "last_checked_at": "2026-12-01T13:19:21Z",
-      "last_fetch_source": "wikidata_api",
+      "updated_at": "2026-12-02T19:24:59Z",
+      "last_checked_at": "2026-12-02T19:24:59Z",
+      "last_fetch_source": "wikipedia",
       "last_fetch_sources": [
-        "wikidata_api"
+        "wikipedia"
       ],
       "source_no_children": {
-        "wikidata_api": "2026-12-01T13:19:21Z"
+        "wikidata_api": "2026-12-01T13:19:21Z",
+        "wikipedia": "2026-12-02T19:24:59Z"
       },
       "source_checked": {
-        "wikidata_api": "2026-12-01T13:19:21Z"
+        "wikidata_api": "2026-12-01T13:19:21Z",
+        "wikipedia": "2026-12-02T19:24:59Z"
       }
     },
     {
@@ -342,18 +344,20 @@
       "quality_score": 100,
       "quality_version": 3,
       "review_status": "approved",
-      "updated_at": "2026-12-01T13:19:20Z",
-      "last_checked_at": "2026-12-01T13:19:20Z",
-      "last_fetch_source": "wikipedia",
+      "updated_at": "2026-12-02T19:25:23Z",
+      "last_checked_at": "2026-12-02T19:25:23Z",
+      "last_fetch_source": "dbpedia",
       "last_fetch_sources": [
-        "wikipedia"
+        "dbpedia"
       ],
       "source_no_children": {
-        "wikidata_api": "2026-11-30T05:24:30Z"
+        "wikidata_api": "2026-11-30T05:24:30Z",
+        "dbpedia": "2026-12-02T19:25:23Z"
       },
       "source_checked": {
         "wikidata_api": "2026-11-30T05:24:30Z",
-        "wikipedia": "2026-12-01T13:19:20Z"
+        "wikipedia": "2026-12-01T13:19:20Z",
+        "dbpedia": "2026-12-02T19:25:23Z"
       }
     },
     {
