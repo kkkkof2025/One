@@ -1,6 +1,6 @@
 {
   "endpoint": "schedule",
-  "generated_at": "2026-12-03T23:00:14Z",
+  "generated_at": "2026-12-04T12:15:44Z",
   "id": "Q2746406",
   "source": "nodes/Q2746406.json",
   "node": {
@@ -77,9 +77,9 @@
     "conceptnet": {
       "source": "conceptnet",
       "reason": "transient_error",
-      "occurred_at": "2026-12-03T23:00:13Z",
+      "occurred_at": "2026-12-04T12:14:39Z",
       "retry_after_seconds": 600,
-      "cooldown_until": "2026-12-03T23:10:13Z",
+      "cooldown_until": "2026-12-04T12:24:39Z",
       "last_error": "HTTP Error 502: Bad Gateway"
     }
   },

@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:赋形剂",
+  "source": "nodes/赋形剂-a6cee8f35ba2.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/赋形剂-a6cee8f35ba2.json",
+  "legacy_children": "../../children/nodes/赋形剂-a6cee8f35ba2.json"
+}

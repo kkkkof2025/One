@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:PH调节剂",
+  "source": "nodes/PH调节剂-3d7fd44baeda.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/PH调节剂-3d7fd44baeda.json",
+  "legacy_children": "../../children/nodes/PH调节剂-3d7fd44baeda.json"
+}

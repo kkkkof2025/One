@@ -3,7 +3,7 @@
   "source": "nodes/Q18537.json",
   "node": {
     "title": "生物质",
-    "children_count": 3,
+    "children_count": 5,
     "id": "Q18537",
     "source_provider": "wikidata",
     "source_relation": "subclass",
@@ -13,11 +13,11 @@
     "quality_score": 100,
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-12-02T19:25:23Z",
-    "last_checked_at": "2026-12-02T19:25:23Z",
-    "last_fetch_source": "dbpedia",
+    "updated_at": "2026-12-04T12:15:44Z",
+    "last_checked_at": "2026-12-04T12:15:44Z",
+    "last_fetch_source": "wikidata",
     "last_fetch_sources": [
-      "dbpedia"
+      "wikidata"
     ],
     "source_no_children": {
       "wikidata_api": "2026-11-30T05:24:30Z",
@@ -26,7 +26,8 @@
     "source_checked": {
       "wikidata_api": "2026-11-30T05:24:30Z",
       "wikipedia": "2026-12-01T13:19:20Z",
-      "dbpedia": "2026-12-02T19:25:23Z"
+      "dbpedia": "2026-12-02T19:25:23Z",
+      "wikidata": "2026-12-04T12:15:44Z"
     }
   },
   "children": [
@@ -71,7 +72,35 @@
       "quality_score": 75,
       "quality_version": 3,
       "review_status": "approved"
+    },
+    {
+      "title": "大型神秘海洋生物屍體",
+      "children_count": 0,
+      "id": "Q1477711",
+      "data_source": "nodes/Q1477711.json",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q1477711",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "生物质能",
+      "children_count": 0,
+      "id": "Q116457430",
+      "data_source": "nodes/Q116457430.json",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q116457430",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
     }
   ],
-  "child_count": 3
+  "child_count": 5
 }

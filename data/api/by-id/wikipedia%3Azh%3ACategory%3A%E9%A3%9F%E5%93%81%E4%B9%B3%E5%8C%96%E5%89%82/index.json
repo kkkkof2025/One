@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:食品乳化剂",
+  "source": "nodes/食品乳化剂-38107a78eded.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/食品乳化剂-38107a78eded.json",
+  "legacy_children": "../../children/nodes/食品乳化剂-38107a78eded.json"
+}

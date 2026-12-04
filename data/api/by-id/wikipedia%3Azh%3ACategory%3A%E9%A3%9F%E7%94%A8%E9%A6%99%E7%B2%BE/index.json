@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:食用香精",
+  "source": "nodes/食用香精-d8a892f018d8.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/食用香精-d8a892f018d8.json",
+  "legacy_children": "../../children/nodes/食用香精-d8a892f018d8.json"
+}

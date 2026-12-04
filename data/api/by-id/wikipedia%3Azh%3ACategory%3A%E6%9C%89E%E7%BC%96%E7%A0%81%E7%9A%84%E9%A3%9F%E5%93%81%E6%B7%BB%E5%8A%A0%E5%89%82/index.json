@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:有E编码的食品添加剂",
+  "source": "nodes/有E编码的食品添加剂-88ab097022fc.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/有E编码的食品添加剂-88ab097022fc.json",
+  "legacy_children": "../../children/nodes/有E编码的食品添加剂-88ab097022fc.json"
+}

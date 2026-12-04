@@ -1,0 +1,23 @@
+{
+  "endpoint": "node",
+  "source": "nodes/膨鬆劑-fbacba2fc4ab.json",
+  "node": {
+    "id": "wikipedia:zh:Category:膨鬆劑",
+    "title": "膨鬆劑",
+    "children_status": "pending",
+    "children": [],
+    "source_provider": "wikipedia",
+    "source_relation": "wikipedia_category",
+    "source_url": "https://zh.wikipedia.org/wiki/Category:%E8%86%A8%E9%AC%86%E5%8A%91",
+    "source_page_id": 911724,
+    "quality_score": 75,
+    "quality_reasons": [
+      "external_id",
+      "zh_label",
+      "good_title_length",
+      "relation:wikipedia_category"
+    ],
+    "quality_version": 3,
+    "review_status": "approved"
+  }
+}

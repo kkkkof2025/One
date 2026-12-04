@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:保存剂",
+  "source": "nodes/保存剂-84c2a320966b.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/保存剂-84c2a320966b.json",
+  "legacy_children": "../../children/nodes/保存剂-84c2a320966b.json"
+}

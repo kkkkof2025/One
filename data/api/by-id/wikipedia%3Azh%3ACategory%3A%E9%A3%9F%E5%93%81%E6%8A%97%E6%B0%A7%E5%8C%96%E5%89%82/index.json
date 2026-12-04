@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:食品抗氧化剂",
+  "source": "nodes/食品抗氧化剂-15be93559ac3.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/食品抗氧化剂-15be93559ac3.json",
+  "legacy_children": "../../children/nodes/食品抗氧化剂-15be93559ac3.json"
+}

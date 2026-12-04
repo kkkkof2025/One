@@ -333,7 +333,7 @@
     },
     {
       "title": "生物质",
-      "children_count": 3,
+      "children_count": 5,
       "id": "Q18537",
       "data_source": "nodes/Q18537.json",
       "source_provider": "wikidata",
@@ -344,11 +344,11 @@
       "quality_score": 100,
       "quality_version": 3,
       "review_status": "approved",
-      "updated_at": "2026-12-02T19:25:23Z",
-      "last_checked_at": "2026-12-02T19:25:23Z",
-      "last_fetch_source": "dbpedia",
+      "updated_at": "2026-12-04T12:15:44Z",
+      "last_checked_at": "2026-12-04T12:15:44Z",
+      "last_fetch_source": "wikidata",
       "last_fetch_sources": [
-        "dbpedia"
+        "wikidata"
       ],
       "source_no_children": {
         "wikidata_api": "2026-11-30T05:24:30Z",
@@ -357,7 +357,8 @@
       "source_checked": {
         "wikidata_api": "2026-11-30T05:24:30Z",
         "wikipedia": "2026-12-01T13:19:20Z",
-        "dbpedia": "2026-12-02T19:25:23Z"
+        "dbpedia": "2026-12-02T19:25:23Z",
+        "wikidata": "2026-12-04T12:15:44Z"
       }
     },
     {

@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:膨鬆劑",
+  "source": "nodes/膨鬆劑-fbacba2fc4ab.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/膨鬆劑-fbacba2fc4ab.json",
+  "legacy_children": "../../children/nodes/膨鬆劑-fbacba2fc4ab.json"
+}
