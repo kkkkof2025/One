@@ -236,13 +236,14 @@
       "source_provider": "wikidata",
       "source_relation": "subclass",
       "source_url": "https://www.wikidata.org/wiki/Q1858805",
-      "children_status": "pending",
+      "children_status": "error",
       "is_leaf": false,
-      "quality_score": 97,
+      "quality_score": 85,
       "quality_version": 3,
       "review_status": "approved",
-      "updated_at": "2026-12-03T23:00:13Z",
-      "last_checked_at": "2026-12-03T23:00:13Z",
+      "updated_at": "2026-12-05T05:26:21Z",
+      "last_checked_at": "2026-12-05T05:26:21Z",
+      "last_error": "dbpedia: <urlopen error [Errno 104] Connection reset by peer>",
       "last_fetch_source": "wikipedia",
       "last_fetch_sources": [
         "wikipedia"
