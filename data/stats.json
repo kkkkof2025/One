@@ -1,60 +1,58 @@
 {
-  "generated_at": "2026-12-06T05:01:30Z",
-  "total_nodes": 1571,
-  "last_added_nodes": 0,
+  "generated_at": "2026-12-07T05:28:07Z",
+  "total_nodes": 1583,
+  "last_added_nodes": 12,
   "last_request_count": 5,
   "last_scanned_nodes": 1725,
   "last_candidate_nodes": 1563,
-  "last_unchanged_requests": 3,
+  "last_unchanged_requests": 1,
   "last_failed_requests": 0,
   "last_end_nodes_marked": 0,
   "last_source_request_counts": {
     "conceptnet": 1,
-    "wikidata": 1,
+    "wikidata": 2,
     "wikipedia": 1,
-    "wikidata_api": 1,
-    "dbpedia": 1
+    "wikidata_api": 1
   },
   "last_source_outcome_counts": {
     "conceptnet": {
       "transient_error_requests": 1
     },
     "wikidata": {
-      "rate_limited_requests": 1
+      "children_returned_requests": 2,
+      "productive_requests": 2,
+      "added_nodes": 11
     },
     "wikipedia": {
       "no_children_requests": 1,
       "unchanged_requests": 1
     },
     "wikidata_api": {
-      "no_children_requests": 1,
-      "unchanged_requests": 1
-    },
-    "dbpedia": {
-      "no_children_requests": 1,
-      "unchanged_requests": 1
+      "children_returned_requests": 1,
+      "productive_requests": 1,
+      "added_nodes": 1
     }
   },
   "last_candidate_source_summary": {
     "candidate_count": 1563,
     "source_progress_counts": {
       "4": 28,
-      "2": 66,
+      "3": 193,
       "1": 2,
-      "0": 1275,
-      "3": 192
+      "0": 1274,
+      "2": 66
     },
     "next_source_counts": {
       "conceptnet": 282,
-      "wikidata": 5,
+      "wikidata": 6,
       "wikipedia": 688,
-      "wikidata_api": 588
+      "wikidata_api": 587
     },
     "available_next_source_counts": {
       "conceptnet": 282,
-      "wikidata": 5,
+      "wikidata": 6,
       "wikipedia": 688,
-      "wikidata_api": 588
+      "wikidata_api": 587
     },
     "blocked_by_cooldown": 0,
     "scheduler": "priority-source-round-robin-v1",
@@ -77,24 +75,24 @@
         "depth": 3
       },
       {
-        "scan_key": "id:Q185716",
-        "title": "有机肥",
+        "scan_key": "id:Q189603",
+        "title": "公共衛生",
         "next_source": "wikidata",
-        "source_progress": 2,
-        "priority": 131.0,
-        "depth": 4
-      },
-      {
-        "scan_key": "id:Q1933714",
-        "title": "有機半導體",
-        "next_source": "wikipedia",
-        "source_progress": 1,
+        "source_progress": 3,
         "priority": 131.0,
         "depth": 4
       },
       {
         "scan_key": "id:Q1939923",
         "title": "体细胞核移植克隆技术",
+        "next_source": "wikipedia",
+        "source_progress": 1,
+        "priority": 131.0,
+        "depth": 4
+      },
+      {
+        "scan_key": "id:Q1989679",
+        "title": "纳流体",
         "next_source": "wikidata_api",
         "source_progress": 0,
         "priority": 131.0,
@@ -130,24 +128,24 @@
           "depth": 3
         },
         {
-          "scan_key": "id:Q185716",
-          "title": "有机肥",
+          "scan_key": "id:Q189603",
+          "title": "公共衛生",
           "next_source": "wikidata",
-          "source_progress": 2,
-          "priority": 131.0,
-          "depth": 4
-        },
-        {
-          "scan_key": "id:Q1933714",
-          "title": "有機半導體",
-          "next_source": "wikipedia",
-          "source_progress": 1,
+          "source_progress": 3,
           "priority": 131.0,
           "depth": 4
         },
         {
           "scan_key": "id:Q1939923",
           "title": "体细胞核移植克隆技术",
+          "next_source": "wikipedia",
+          "source_progress": 1,
+          "priority": 131.0,
+          "depth": 4
+        },
+        {
+          "scan_key": "id:Q1989679",
+          "title": "纳流体",
           "next_source": "wikidata_api",
           "source_progress": 0,
           "priority": 131.0,
@@ -167,15 +165,15 @@
   "growth_efficiency_summary": {
     "window_runs": 8,
     "window_limit": 8,
-    "added_nodes": 46,
+    "added_nodes": 44,
     "requests": 40,
-    "added_per_request": 1.15,
-    "zero_growth_streak": 2,
-    "last_productive_run_at": "2026-12-04T12:15:44Z",
+    "added_per_request": 1.1,
+    "zero_growth_streak": 0,
+    "last_productive_run_at": "2026-12-07T05:28:07Z",
     "source_request_counts": {
       "conceptnet": 8,
-      "wikidata": 10,
-      "wikipedia": 10,
+      "wikidata": 11,
+      "wikipedia": 9,
       "wikidata_api": 8,
       "dbpedia": 4
     },
@@ -184,23 +182,26 @@
         "transient_error_requests": 8
       },
       "wikidata": {
-        "children_returned_requests": 3,
-        "productive_requests": 3,
-        "added_nodes": 11,
         "no_children_requests": 2,
         "unchanged_requests": 2,
+        "children_returned_requests": 4,
+        "productive_requests": 4,
+        "added_nodes": 19,
         "rate_limited_requests": 5
       },
       "wikipedia": {
         "no_children_requests": 6,
         "unchanged_requests": 6,
-        "children_returned_requests": 4,
-        "productive_requests": 4,
-        "added_nodes": 35
+        "children_returned_requests": 3,
+        "productive_requests": 3,
+        "added_nodes": 24
       },
       "wikidata_api": {
-        "no_children_requests": 8,
-        "unchanged_requests": 8
+        "no_children_requests": 7,
+        "unchanged_requests": 7,
+        "children_returned_requests": 1,
+        "productive_requests": 1,
+        "added_nodes": 1
       },
       "dbpedia": {
         "no_children_requests": 3,
@@ -212,7 +213,7 @@
   "max_sources_per_node": 1,
   "last_stop_reason": "",
   "end_node_count": 0,
-  "history_entries": 230,
+  "history_entries": 231,
   "history_file": "growth_history.json",
   "end_nodes_file": "end_nodes.json",
   "scan_state_file": "scan_state.json",

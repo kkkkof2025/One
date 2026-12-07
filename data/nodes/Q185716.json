@@ -1,29 +1,72 @@
 {
   "id": "Q185716",
   "title": "有机肥",
-  "children_status": "pending",
-  "children": [],
+  "children_status": "loaded",
+  "children": [
+    {
+      "title": "家禽垫料",
+      "data_source": "nodes/Q4383117.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q4383117",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q4383117",
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "海鸟粪",
+      "data_source": "nodes/Q170185.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q170185",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q170185",
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "綠肥",
+      "data_source": "nodes/Q954381.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q954381",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q954381",
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    }
+  ],
   "source_provider": "wikidata",
   "source_relation": "subclass",
   "source_url": "https://www.wikidata.org/wiki/Q185716",
-  "quality_score": 97,
+  "quality_score": 100,
   "quality_reasons": [
     "qid",
     "zh_label",
     "good_title_length",
-    "relation:subclass"
+    "relation:subclass",
+    "loaded",
+    "has_children"
   ],
   "quality_version": 3,
   "review_status": "approved",
-  "updated_at": "2026-12-02T19:24:59Z",
-  "last_checked_at": "2026-12-02T19:24:59Z",
-  "last_fetch_source": "wikipedia",
+  "updated_at": "2026-12-07T05:28:07Z",
+  "last_checked_at": "2026-12-07T05:28:07Z",
+  "last_fetch_source": "wikidata",
   "last_fetch_sources": [
-    "wikipedia"
+    "wikidata"
   ],
   "source_checked": {
     "wikidata_api": "2026-12-01T13:19:21Z",
-    "wikipedia": "2026-12-02T19:24:59Z"
+    "wikipedia": "2026-12-02T19:24:59Z",
+    "wikidata": "2026-12-07T05:28:07Z"
   },
   "source_no_children": {
     "wikidata_api": "2026-12-01T13:19:21Z",

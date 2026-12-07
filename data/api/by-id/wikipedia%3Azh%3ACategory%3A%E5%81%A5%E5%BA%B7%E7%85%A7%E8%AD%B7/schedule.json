@@ -1,6 +1,6 @@
 {
   "endpoint": "schedule",
-  "generated_at": "2026-12-06T05:01:30Z",
+  "generated_at": "2026-12-07T05:28:07Z",
   "id": "wikipedia:zh:Category:健康照護",
   "source": "nodes/健康照護-6dfeeecc9c70.json",
   "node": {
@@ -72,9 +72,9 @@
     "conceptnet": {
       "source": "conceptnet",
       "reason": "transient_error",
-      "occurred_at": "2026-12-06T05:01:28Z",
+      "occurred_at": "2026-12-07T05:27:02Z",
       "retry_after_seconds": 600,
-      "cooldown_until": "2026-12-06T05:11:28Z",
+      "cooldown_until": "2026-12-07T05:37:02Z",
       "last_error": "HTTP Error 502: Bad Gateway"
     }
   },

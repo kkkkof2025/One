@@ -3,21 +3,21 @@
   "source": "nodes/Q189603.json",
   "node": {
     "title": "公共衛生",
-    "children_count": 0,
+    "children_count": 8,
     "id": "Q189603",
     "source_provider": "wikidata",
     "source_relation": "subclass",
     "source_url": "https://www.wikidata.org/wiki/Q189603",
-    "children_status": "pending",
+    "children_status": "loaded",
     "is_leaf": false,
-    "quality_score": 97,
+    "quality_score": 100,
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-12-06T05:01:29Z",
-    "last_checked_at": "2026-12-06T05:01:29Z",
-    "last_fetch_source": "dbpedia",
+    "updated_at": "2026-12-07T05:27:03Z",
+    "last_checked_at": "2026-12-07T05:27:03Z",
+    "last_fetch_source": "wikidata",
     "last_fetch_sources": [
-      "dbpedia"
+      "wikidata"
     ],
     "source_no_children": {
       "wikidata_api": "2026-12-04T12:14:40Z",
@@ -27,9 +27,123 @@
     "source_checked": {
       "wikidata_api": "2026-12-04T12:14:40Z",
       "wikipedia": "2026-12-05T05:26:18Z",
-      "dbpedia": "2026-12-06T05:01:29Z"
+      "dbpedia": "2026-12-06T05:01:29Z",
+      "wikidata": "2026-12-07T05:27:03Z"
     }
   },
-  "children": [],
-  "child_count": 0
+  "children": [
+    {
+      "title": "2019冠状病毒病疫苗",
+      "children_count": 0,
+      "id": "Q87719492",
+      "data_source": "nodes/Q87719492.json",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q87719492",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "DNA疫苗",
+      "children_count": 0,
+      "id": "Q578537",
+      "data_source": "nodes/Q578537.json",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q578537",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "HIV疫苗",
+      "children_count": 0,
+      "id": "Q1479804",
+      "data_source": "nodes/Q1479804.json",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q1479804",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "RNA疫苗",
+      "children_count": 0,
+      "id": "Q85795487",
+      "data_source": "nodes/Q85795487.json",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q85795487",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "中央流行疫情指揮中心",
+      "children_count": 0,
+      "id": "Q89990395",
+      "data_source": "nodes/Q89990395.json",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q89990395",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "乙型肝炎疫苗",
+      "children_count": 0,
+      "id": "Q117749",
+      "data_source": "nodes/Q117749.json",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q117749",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "健康危机",
+      "children_count": 0,
+      "id": "Q3002774",
+      "data_source": "nodes/Q3002774.json",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q3002774",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "傷寒疫苗",
+      "children_count": 0,
+      "id": "Q7861081",
+      "data_source": "nodes/Q7861081.json",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q7861081",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    }
+  ],
+  "child_count": 8
 }

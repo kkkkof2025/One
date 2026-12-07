@@ -3,21 +3,21 @@
   "source": "nodes/Q185716.json",
   "node": {
     "title": "有机肥",
-    "children_count": 0,
+    "children_count": 3,
     "id": "Q185716",
     "source_provider": "wikidata",
     "source_relation": "subclass",
     "source_url": "https://www.wikidata.org/wiki/Q185716",
-    "children_status": "pending",
+    "children_status": "loaded",
     "is_leaf": false,
-    "quality_score": 97,
+    "quality_score": 100,
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-12-02T19:24:59Z",
-    "last_checked_at": "2026-12-02T19:24:59Z",
-    "last_fetch_source": "wikipedia",
+    "updated_at": "2026-12-07T05:28:07Z",
+    "last_checked_at": "2026-12-07T05:28:07Z",
+    "last_fetch_source": "wikidata",
     "last_fetch_sources": [
-      "wikipedia"
+      "wikidata"
     ],
     "source_no_children": {
       "wikidata_api": "2026-12-01T13:19:21Z",
@@ -25,9 +25,53 @@
     },
     "source_checked": {
       "wikidata_api": "2026-12-01T13:19:21Z",
-      "wikipedia": "2026-12-02T19:24:59Z"
+      "wikipedia": "2026-12-02T19:24:59Z",
+      "wikidata": "2026-12-07T05:28:07Z"
     }
   },
-  "children": [],
-  "child_count": 0
+  "children": [
+    {
+      "title": "家禽垫料",
+      "children_count": 0,
+      "id": "Q4383117",
+      "data_source": "nodes/Q4383117.json",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q4383117",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "海鸟粪",
+      "children_count": 0,
+      "id": "Q170185",
+      "data_source": "nodes/Q170185.json",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q170185",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "綠肥",
+      "children_count": 0,
+      "id": "Q954381",
+      "data_source": "nodes/Q954381.json",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q954381",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    }
+  ],
+  "child_count": 3
 }

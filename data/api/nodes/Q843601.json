@@ -35,20 +35,20 @@
       {
         "title": "公共衛生",
         "data_source": "nodes/Q189603.json",
-        "children_status": "pending",
+        "children_status": "loaded",
         "is_leaf": false,
         "id": "Q189603",
         "source_provider": "wikidata",
         "source_relation": "subclass",
         "source_url": "https://www.wikidata.org/wiki/Q189603",
-        "quality_score": 97,
+        "quality_score": 100,
         "quality_version": 3,
         "review_status": "approved",
-        "updated_at": "2026-12-06T05:01:29Z",
-        "last_checked_at": "2026-12-06T05:01:29Z",
-        "last_fetch_source": "dbpedia",
+        "updated_at": "2026-12-07T05:27:03Z",
+        "last_checked_at": "2026-12-07T05:27:03Z",
+        "last_fetch_source": "wikidata",
         "last_fetch_sources": [
-          "dbpedia"
+          "wikidata"
         ],
         "source_no_children": {
           "wikidata_api": "2026-12-04T12:14:40Z",
@@ -58,7 +58,8 @@
         "source_checked": {
           "wikidata_api": "2026-12-04T12:14:40Z",
           "wikipedia": "2026-12-05T05:26:18Z",
-          "dbpedia": "2026-12-06T05:01:29Z"
+          "dbpedia": "2026-12-06T05:01:29Z",
+          "wikidata": "2026-12-07T05:27:03Z"
         }
       },
       {

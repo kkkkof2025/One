@@ -1,0 +1,18 @@
+{
+  "endpoint": "children",
+  "source": "nodes/Q87719492.json",
+  "node": {
+    "title": "2019冠状病毒病疫苗",
+    "children_count": 0,
+    "id": "Q87719492",
+    "source_provider": "wikidata",
+    "source_relation": "instance",
+    "source_url": "https://www.wikidata.org/wiki/Q87719492",
+    "children_status": "pending",
+    "quality_score": 81,
+    "quality_version": 3,
+    "review_status": "approved"
+  },
+  "children": [],
+  "child_count": 0
+}

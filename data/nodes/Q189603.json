@@ -1,30 +1,138 @@
 {
   "id": "Q189603",
   "title": "公共衛生",
-  "children_status": "pending",
-  "children": [],
+  "children_status": "loaded",
+  "children": [
+    {
+      "title": "2019冠状病毒病疫苗",
+      "data_source": "nodes/Q87719492.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q87719492",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q87719492",
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "DNA疫苗",
+      "data_source": "nodes/Q578537.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q578537",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q578537",
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "HIV疫苗",
+      "data_source": "nodes/Q1479804.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q1479804",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q1479804",
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "RNA疫苗",
+      "data_source": "nodes/Q85795487.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q85795487",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q85795487",
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "中央流行疫情指揮中心",
+      "data_source": "nodes/Q89990395.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q89990395",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q89990395",
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "乙型肝炎疫苗",
+      "data_source": "nodes/Q117749.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q117749",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q117749",
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "健康危机",
+      "data_source": "nodes/Q3002774.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q3002774",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q3002774",
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "傷寒疫苗",
+      "data_source": "nodes/Q7861081.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q7861081",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q7861081",
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    }
+  ],
   "source_provider": "wikidata",
   "source_relation": "subclass",
   "source_url": "https://www.wikidata.org/wiki/Q189603",
-  "quality_score": 97,
+  "quality_score": 100,
   "quality_reasons": [
     "qid",
     "zh_label",
     "good_title_length",
-    "relation:subclass"
+    "relation:subclass",
+    "loaded",
+    "has_children"
   ],
   "quality_version": 3,
   "review_status": "approved",
-  "updated_at": "2026-12-06T05:01:29Z",
-  "last_checked_at": "2026-12-06T05:01:29Z",
-  "last_fetch_source": "dbpedia",
+  "updated_at": "2026-12-07T05:27:03Z",
+  "last_checked_at": "2026-12-07T05:27:03Z",
+  "last_fetch_source": "wikidata",
   "last_fetch_sources": [
-    "dbpedia"
+    "wikidata"
   ],
   "source_checked": {
     "wikidata_api": "2026-12-04T12:14:40Z",
     "wikipedia": "2026-12-05T05:26:18Z",
-    "dbpedia": "2026-12-06T05:01:29Z"
+    "dbpedia": "2026-12-06T05:01:29Z",
+    "wikidata": "2026-12-07T05:27:03Z"
   },
   "source_no_children": {
     "wikidata_api": "2026-12-04T12:14:40Z",
