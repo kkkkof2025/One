@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T05:28:11Z",
+  "generated_at": "2026-12-08T09:11:12Z",
   "threshold": 45,
   "limit": 200,
-  "total_candidates": 177,
+  "total_candidates": 178,
   "suppressed_items": 0,
   "decision_file": "review_decisions.json",
-  "total_items": 177,
+  "total_items": 178,
   "reason_distribution": {
-    "total_items": 177,
+    "total_items": 178,
     "categories": [
       {
         "key": "non_zh_label",
@@ -36,7 +36,7 @@
       {
         "key": "error",
         "label": "加载错误",
-        "count": 53,
+        "count": 54,
         "sample_review_keys": [
           "id:Q8001388",
           "id:Q1349305",
@@ -100,11 +100,11 @@
     "raw_reasons": [
       {
         "reason": "good_title_length",
-        "count": 173
+        "count": 174
       },
       {
         "reason": "qid",
-        "count": 172
+        "count": 173
       },
       {
         "reason": "missing_relation",
@@ -112,7 +112,7 @@
       },
       {
         "reason": "zh_label",
-        "count": 90
+        "count": 91
       },
       {
         "reason": "non_zh_label",
@@ -120,7 +120,7 @@
       },
       {
         "reason": "fetch_error",
-        "count": 53
+        "count": 54
       },
       {
         "reason": "relation:has_part",
@@ -132,7 +132,7 @@
       },
       {
         "reason": "relation:subclass",
-        "count": 15
+        "count": 16
       },
       {
         "reason": "has_children",
@@ -200,7 +200,7 @@
       {
         "status": "error",
         "label": "加载错误",
-        "count": 53
+        "count": 54
       },
       {
         "status": "loaded",
@@ -2825,6 +2825,32 @@
       "priority": 45.0,
       "suggested_action": "检查 last_error，必要时降低请求频率、重试或改为人工节点。",
       "review_key": "id:Q1858805",
+      "primary_reason": "error",
+      "primary_reason_label": "加载错误"
+    },
+    {
+      "title": "体细胞核移植克隆技术",
+      "children_status": "error",
+      "quality_score": 85,
+      "review_status": "approved",
+      "quality_reasons": [
+        "qid",
+        "zh_label",
+        "good_title_length",
+        "relation:subclass",
+        "fetch_error"
+      ],
+      "id": "Q1939923",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q1939923",
+      "updated_at": "2026-12-08T09:11:10Z",
+      "last_error": "dbpedia: <urlopen error [Errno 104] Connection reset by peer>",
+      "path": "万物 / 生命 / 繁殖 / 生殖醫學科 / 体细胞核移植克隆技术",
+      "location": "nodes/Q1939923.json",
+      "priority": 45.0,
+      "suggested_action": "检查 last_error，必要时降低请求频率、重试或改为人工节点。",
+      "review_key": "id:Q1939923",
       "primary_reason": "error",
       "primary_reason_label": "加载错误"
     },
