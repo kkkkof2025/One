@@ -126,7 +126,19 @@
         "source_url": "https://www.wikidata.org/wiki/Q212254",
         "quality_score": 97,
         "quality_version": 3,
-        "review_status": "approved"
+        "review_status": "approved",
+        "updated_at": "2026-12-09T08:47:05Z",
+        "last_checked_at": "2026-12-09T08:47:05Z",
+        "last_fetch_source": "wikidata_api",
+        "last_fetch_sources": [
+          "wikidata_api"
+        ],
+        "source_no_children": {
+          "wikidata_api": "2026-12-09T08:47:05Z"
+        },
+        "source_checked": {
+          "wikidata_api": "2026-12-09T08:47:05Z"
+        }
       },
       {
         "title": "塑料",
@@ -227,19 +239,21 @@
         "quality_score": 97,
         "quality_version": 3,
         "review_status": "approved",
-        "updated_at": "2026-12-06T05:01:29Z",
-        "last_checked_at": "2026-12-06T05:01:29Z",
-        "last_fetch_source": "wikipedia",
+        "updated_at": "2026-12-09T08:47:05Z",
+        "last_checked_at": "2026-12-09T08:47:05Z",
+        "last_fetch_source": "wikidata",
         "last_fetch_sources": [
-          "wikipedia"
+          "wikidata"
         ],
         "source_no_children": {
           "wikidata_api": "2026-12-05T05:26:18Z",
-          "wikipedia": "2026-12-06T05:01:29Z"
+          "wikipedia": "2026-12-06T05:01:29Z",
+          "wikidata": "2026-12-09T08:47:05Z"
         },
         "source_checked": {
           "wikidata_api": "2026-12-05T05:26:18Z",
-          "wikipedia": "2026-12-06T05:01:29Z"
+          "wikipedia": "2026-12-06T05:01:29Z",
+          "wikidata": "2026-12-09T08:47:05Z"
         }
       },
       {
