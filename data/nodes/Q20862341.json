@@ -1,29 +1,46 @@
 {
   "id": "Q20862341",
   "title": "助產學",
-  "children_status": "pending",
-  "children": [],
+  "children_status": "loaded",
+  "children": [
+    {
+      "title": "產前和圍產期心理學",
+      "data_source": "nodes/Q1350015.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q1350015",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q1350015",
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    }
+  ],
   "source_provider": "wikidata",
   "source_relation": "subclass",
   "source_url": "https://www.wikidata.org/wiki/Q20862341",
-  "quality_score": 97,
+  "quality_score": 100,
   "quality_reasons": [
     "qid",
     "zh_label",
     "good_title_length",
-    "relation:subclass"
+    "relation:subclass",
+    "loaded",
+    "has_children"
   ],
   "quality_version": 3,
   "review_status": "approved",
-  "updated_at": "2026-12-09T08:47:05Z",
-  "last_checked_at": "2026-12-09T08:47:05Z",
-  "last_fetch_source": "wikipedia",
+  "updated_at": "2026-12-10T12:16:36Z",
+  "last_checked_at": "2026-12-10T12:16:36Z",
+  "last_fetch_source": "wikidata",
   "last_fetch_sources": [
-    "wikipedia"
+    "wikidata"
   ],
   "source_checked": {
     "wikidata_api": "2026-12-08T09:11:05Z",
-    "wikipedia": "2026-12-09T08:47:05Z"
+    "wikipedia": "2026-12-09T08:47:05Z",
+    "wikidata": "2026-12-10T12:16:36Z"
   },
   "source_no_children": {
     "wikidata_api": "2026-12-08T09:11:05Z",

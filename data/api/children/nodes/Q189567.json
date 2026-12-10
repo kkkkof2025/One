@@ -3,7 +3,7 @@
   "source": "nodes/Q189567.json",
   "node": {
     "title": "食品添加剂",
-    "children_count": 13,
+    "children_count": 16,
     "id": "Q189567",
     "source_provider": "wikidata",
     "source_relation": "subclass",
@@ -13,18 +13,19 @@
     "quality_score": 100,
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-12-04T12:14:39Z",
-    "last_checked_at": "2026-12-04T12:14:39Z",
-    "last_fetch_source": "wikipedia",
+    "updated_at": "2026-12-10T12:17:41Z",
+    "last_checked_at": "2026-12-10T12:17:41Z",
+    "last_fetch_source": "wikidata",
     "last_fetch_sources": [
-      "wikipedia"
+      "wikidata"
     ],
     "source_no_children": {
       "wikidata_api": "2026-12-03T23:00:13Z"
     },
     "source_checked": {
       "wikidata_api": "2026-12-03T23:00:13Z",
-      "wikipedia": "2026-12-04T12:14:39Z"
+      "wikipedia": "2026-12-04T12:14:39Z",
+      "wikidata": "2026-12-10T12:17:41Z"
     }
   },
   "children": [
@@ -209,7 +210,49 @@
       "quality_score": 75,
       "quality_version": 3,
       "review_status": "approved"
+    },
+    {
+      "title": "化製澱粉",
+      "children_count": 0,
+      "id": "Q415766",
+      "data_source": "nodes/Q415766.json",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q415766",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "奶粉",
+      "children_count": 0,
+      "id": "Q496696",
+      "data_source": "nodes/Q496696.json",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q496696",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "盐卤",
+      "children_count": 0,
+      "id": "Q18358492",
+      "data_source": "nodes/Q18358492.json",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q18358492",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
     }
   ],
-  "child_count": 13
+  "child_count": 16
 }
