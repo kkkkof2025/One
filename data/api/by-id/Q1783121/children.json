@@ -146,22 +146,22 @@
     },
     {
       "title": "堆肥",
-      "children_count": 0,
+      "children_count": 2,
       "id": "Q212254",
       "data_source": "nodes/Q212254.json",
       "source_provider": "wikidata",
       "source_relation": "subclass",
       "source_url": "https://www.wikidata.org/wiki/Q212254",
-      "children_status": "pending",
+      "children_status": "loaded",
       "is_leaf": false,
-      "quality_score": 97,
+      "quality_score": 100,
       "quality_version": 3,
       "review_status": "approved",
-      "updated_at": "2026-12-10T12:16:36Z",
-      "last_checked_at": "2026-12-10T12:16:36Z",
-      "last_fetch_source": "wikipedia",
+      "updated_at": "2026-12-11T12:59:11Z",
+      "last_checked_at": "2026-12-11T12:59:11Z",
+      "last_fetch_source": "wikidata",
       "last_fetch_sources": [
-        "wikipedia"
+        "wikidata"
       ],
       "source_no_children": {
         "wikidata_api": "2026-12-09T08:47:05Z",
@@ -169,7 +169,8 @@
       },
       "source_checked": {
         "wikidata_api": "2026-12-09T08:47:05Z",
-        "wikipedia": "2026-12-10T12:16:36Z"
+        "wikipedia": "2026-12-10T12:16:36Z",
+        "wikidata": "2026-12-11T12:59:11Z"
       }
     },
     {

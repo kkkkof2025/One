@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T12:17:41Z",
-  "total_nodes": 1587,
-  "last_added_nodes": 4,
+  "generated_at": "2026-12-11T13:00:17Z",
+  "total_nodes": 1589,
+  "last_added_nodes": 2,
   "last_request_count": 5,
-  "last_scanned_nodes": 1737,
-  "last_candidate_nodes": 1575,
-  "last_unchanged_requests": 2,
+  "last_scanned_nodes": 1741,
+  "last_candidate_nodes": 1579,
+  "last_unchanged_requests": 3,
   "last_failed_requests": 0,
   "last_end_nodes_marked": 0,
   "last_source_request_counts": {
@@ -20,8 +20,10 @@
     },
     "wikidata": {
       "children_returned_requests": 2,
-      "productive_requests": 2,
-      "added_nodes": 4
+      "productive_requests": 1,
+      "added_nodes": 2,
+      "duplicate_requests": 1,
+      "unchanged_requests": 1
     },
     "wikipedia": {
       "no_children_requests": 1,
@@ -33,25 +35,25 @@
     }
   },
   "last_candidate_source_summary": {
-    "candidate_count": 1575,
+    "candidate_count": 1579,
     "source_progress_counts": {
       "4": 29,
-      "2": 67,
+      "2": 66,
       "1": 2,
-      "0": 1283,
-      "3": 194
+      "0": 1286,
+      "3": 196
     },
     "next_source_counts": {
-      "conceptnet": 285,
-      "wikidata": 6,
+      "conceptnet": 287,
+      "wikidata": 5,
       "wikipedia": 688,
-      "wikidata_api": 596
+      "wikidata_api": 599
     },
     "available_next_source_counts": {
-      "conceptnet": 285,
-      "wikidata": 6,
+      "conceptnet": 287,
+      "wikidata": 5,
       "wikipedia": 688,
-      "wikidata_api": 596
+      "wikidata_api": 599
     },
     "blocked_by_cooldown": 0,
     "scheduler": "priority-source-round-robin-v1",
@@ -74,24 +76,24 @@
         "depth": 3
       },
       {
-        "scan_key": "id:Q20862341",
-        "title": "助產學",
+        "scan_key": "id:Q212254",
+        "title": "堆肥",
         "next_source": "wikidata",
         "source_progress": 2,
         "priority": 131.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q212254",
-        "title": "堆肥",
+        "scan_key": "id:Q213843",
+        "title": "乌班图",
         "next_source": "wikipedia",
         "source_progress": 1,
         "priority": 131.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q213843",
-        "title": "乌班图",
+        "scan_key": "id:Q2164782",
+        "title": "二级预防",
         "next_source": "wikidata_api",
         "source_progress": 0,
         "priority": 131.0,
@@ -127,24 +129,24 @@
           "depth": 3
         },
         {
-          "scan_key": "id:Q20862341",
-          "title": "助產學",
+          "scan_key": "id:Q212254",
+          "title": "堆肥",
           "next_source": "wikidata",
           "source_progress": 2,
           "priority": 131.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q212254",
-          "title": "堆肥",
+          "scan_key": "id:Q213843",
+          "title": "乌班图",
           "next_source": "wikipedia",
           "source_progress": 1,
           "priority": 131.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q213843",
-          "title": "乌班图",
+          "scan_key": "id:Q2164782",
+          "title": "二级预防",
           "next_source": "wikidata_api",
           "source_progress": 0,
           "priority": 131.0,
@@ -164,36 +166,37 @@
   "growth_efficiency_summary": {
     "window_runs": 8,
     "window_limit": 8,
-    "added_nodes": 31,
+    "added_nodes": 33,
     "requests": 40,
-    "added_per_request": 0.775,
+    "added_per_request": 0.825,
     "zero_growth_streak": 0,
-    "last_productive_run_at": "2026-12-10T12:17:41Z",
+    "last_productive_run_at": "2026-12-11T13:00:17Z",
     "source_request_counts": {
       "conceptnet": 8,
-      "wikidata": 12,
+      "wikidata": 13,
       "wikipedia": 8,
       "wikidata_api": 8,
-      "dbpedia": 4
+      "dbpedia": 3
     },
     "source_outcome_counts": {
       "conceptnet": {
         "transient_error_requests": 8
       },
       "wikidata": {
-        "rate_limited_requests": 5,
         "no_children_requests": 2,
-        "unchanged_requests": 2,
-        "children_returned_requests": 5,
-        "productive_requests": 5,
-        "added_nodes": 17
+        "unchanged_requests": 3,
+        "children_returned_requests": 7,
+        "productive_requests": 6,
+        "added_nodes": 19,
+        "rate_limited_requests": 4,
+        "duplicate_requests": 1
       },
       "wikipedia": {
-        "no_children_requests": 7,
-        "unchanged_requests": 7,
         "children_returned_requests": 1,
         "productive_requests": 1,
-        "added_nodes": 13
+        "added_nodes": 13,
+        "no_children_requests": 7,
+        "unchanged_requests": 7
       },
       "wikidata_api": {
         "no_children_requests": 7,
@@ -203,16 +206,16 @@
         "added_nodes": 1
       },
       "dbpedia": {
-        "no_children_requests": 2,
-        "unchanged_requests": 2,
-        "failed_requests": 2
+        "failed_requests": 2,
+        "no_children_requests": 1,
+        "unchanged_requests": 1
       }
     }
   },
   "max_sources_per_node": 1,
   "last_stop_reason": "",
   "end_node_count": 0,
-  "history_entries": 234,
+  "history_entries": 235,
   "history_file": "growth_history.json",
   "end_nodes_file": "end_nodes.json",
   "scan_state_file": "scan_state.json",
