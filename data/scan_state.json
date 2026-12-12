@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T13:00:17Z",
+  "updated_at": "2026-12-12T13:08:13Z",
   "fetch_strategy_version": 8,
   "scan_order": "priority-depth-first-source-round-robin-v1",
-  "last_scan_key": "id:Q1989679",
-  "last_scan_title": "纳流体",
-  "candidate_count": 1579,
+  "last_scan_key": "id:Q1858805",
+  "last_scan_title": "四級預防",
+  "candidate_count": 1581,
   "selected_count": 6,
   "request_count": 5,
   "max_requests": 5,
@@ -34,11 +34,8 @@
       "transient_error_requests": 1
     },
     "wikidata": {
-      "children_returned_requests": 2,
-      "productive_requests": 1,
-      "added_nodes": 2,
-      "duplicate_requests": 1,
-      "unchanged_requests": 1
+      "no_children_requests": 2,
+      "unchanged_requests": 2
     },
     "wikipedia": {
       "no_children_requests": 1,
@@ -53,32 +50,32 @@
     "conceptnet": {
       "source": "conceptnet",
       "reason": "transient_error",
-      "occurred_at": "2026-12-11T12:59:11Z",
+      "occurred_at": "2026-12-12T13:07:08Z",
       "retry_after_seconds": 600,
-      "cooldown_until": "2026-12-11T13:09:11Z",
+      "cooldown_until": "2026-12-12T13:17:08Z",
       "last_error": "HTTP Error 502: Bad Gateway"
     }
   },
   "candidate_source_summary": {
-    "candidate_count": 1579,
+    "candidate_count": 1581,
     "source_progress_counts": {
       "4": 29,
-      "2": 66,
+      "2": 65,
       "1": 2,
-      "0": 1286,
-      "3": 196
+      "0": 1287,
+      "3": 198
     },
     "next_source_counts": {
-      "conceptnet": 287,
-      "wikidata": 5,
+      "conceptnet": 289,
+      "wikidata": 4,
       "wikipedia": 688,
-      "wikidata_api": 599
+      "wikidata_api": 600
     },
     "available_next_source_counts": {
-      "conceptnet": 287,
-      "wikidata": 5,
+      "conceptnet": 289,
+      "wikidata": 4,
       "wikipedia": 688,
-      "wikidata_api": 599
+      "wikidata_api": 600
     },
     "blocked_by_cooldown": 0,
     "scheduler": "priority-source-round-robin-v1",
@@ -101,24 +98,24 @@
         "depth": 3
       },
       {
-        "scan_key": "id:Q212254",
-        "title": "堆肥",
+        "scan_key": "id:Q213843",
+        "title": "乌班图",
         "next_source": "wikidata",
         "source_progress": 2,
         "priority": 131.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q213843",
-        "title": "乌班图",
+        "scan_key": "id:Q2164782",
+        "title": "二级预防",
         "next_source": "wikipedia",
         "source_progress": 1,
         "priority": 131.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q2164782",
-        "title": "二级预防",
+        "scan_key": "id:Q2245907",
+        "title": "火藥味",
         "next_source": "wikidata_api",
         "source_progress": 0,
         "priority": 131.0,
@@ -154,24 +151,24 @@
           "depth": 3
         },
         {
-          "scan_key": "id:Q212254",
-          "title": "堆肥",
+          "scan_key": "id:Q213843",
+          "title": "乌班图",
           "next_source": "wikidata",
           "source_progress": 2,
           "priority": 131.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q213843",
-          "title": "乌班图",
+          "scan_key": "id:Q2164782",
+          "title": "二级预防",
           "next_source": "wikipedia",
           "source_progress": 1,
           "priority": 131.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q2164782",
-          "title": "二级预防",
+          "scan_key": "id:Q2245907",
+          "title": "火藥味",
           "next_source": "wikidata_api",
           "source_progress": 0,
           "priority": 131.0,

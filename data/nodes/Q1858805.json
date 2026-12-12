@@ -1,35 +1,35 @@
 {
   "id": "Q1858805",
   "title": "四級預防",
-  "children_status": "error",
+  "children_status": "pending",
   "children": [],
   "source_provider": "wikidata",
   "source_relation": "subclass",
   "source_url": "https://www.wikidata.org/wiki/Q1858805",
-  "quality_score": 85,
+  "quality_score": 97,
   "quality_reasons": [
     "qid",
     "zh_label",
     "good_title_length",
-    "relation:subclass",
-    "fetch_error"
+    "relation:subclass"
   ],
   "quality_version": 3,
   "review_status": "approved",
-  "updated_at": "2026-12-05T05:26:21Z",
-  "last_checked_at": "2026-12-05T05:26:21Z",
-  "last_fetch_source": "wikipedia",
+  "updated_at": "2026-12-12T13:08:13Z",
+  "last_checked_at": "2026-12-12T13:08:13Z",
+  "last_fetch_source": "wikidata",
   "last_fetch_sources": [
-    "wikipedia"
+    "wikidata"
   ],
   "source_checked": {
     "wikidata_api": "2026-12-02T19:24:59Z",
-    "wikipedia": "2026-12-03T23:00:13Z"
+    "wikipedia": "2026-12-03T23:00:13Z",
+    "wikidata": "2026-12-12T13:08:13Z"
   },
   "source_no_children": {
     "wikidata_api": "2026-12-02T19:24:59Z",
-    "wikipedia": "2026-12-03T23:00:13Z"
+    "wikipedia": "2026-12-03T23:00:13Z",
+    "wikidata": "2026-12-12T13:08:13Z"
   },
-  "is_leaf": false,
-  "last_error": "dbpedia: <urlopen error [Errno 104] Connection reset by peer>"
+  "is_leaf": false
 }

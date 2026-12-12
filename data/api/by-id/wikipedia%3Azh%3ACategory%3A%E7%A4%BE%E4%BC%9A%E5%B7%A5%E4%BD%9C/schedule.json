@@ -1,6 +1,6 @@
 {
   "endpoint": "schedule",
-  "generated_at": "2026-12-11T13:00:17Z",
+  "generated_at": "2026-12-12T13:08:14Z",
   "id": "wikipedia:zh:Category:社会工作",
   "source": "nodes/社会工作-a22cf3444708.json",
   "node": {
@@ -52,9 +52,9 @@
     "conceptnet": {
       "source": "conceptnet",
       "reason": "transient_error",
-      "occurred_at": "2026-12-11T12:59:11Z",
+      "occurred_at": "2026-12-12T13:07:08Z",
       "retry_after_seconds": 600,
-      "cooldown_until": "2026-12-11T13:09:11Z",
+      "cooldown_until": "2026-12-12T13:17:08Z",
       "last_error": "HTTP Error 502: Bad Gateway"
     }
   },

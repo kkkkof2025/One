@@ -1,6 +1,6 @@
 {
   "endpoint": "nextSchedule",
-  "generated_at": "2026-12-11T13:00:17Z",
+  "generated_at": "2026-12-12T13:08:14Z",
   "source": "getScanState.json",
   "request_limit": 5,
   "selection_limit": 5,
@@ -22,24 +22,24 @@
       "depth": 3
     },
     {
-      "scan_key": "id:Q212254",
-      "title": "堆肥",
+      "scan_key": "id:Q213843",
+      "title": "乌班图",
       "next_source": "wikidata",
       "source_progress": 2,
       "priority": 131.0,
       "depth": 4
     },
     {
-      "scan_key": "id:Q213843",
-      "title": "乌班图",
+      "scan_key": "id:Q2164782",
+      "title": "二级预防",
       "next_source": "wikipedia",
       "source_progress": 1,
       "priority": 131.0,
       "depth": 4
     },
     {
-      "scan_key": "id:Q2164782",
-      "title": "二级预防",
+      "scan_key": "id:Q2245907",
+      "title": "火藥味",
       "next_source": "wikidata_api",
       "source_progress": 0,
       "priority": 131.0,
