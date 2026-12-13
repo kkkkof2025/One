@@ -1,35 +1,35 @@
 {
   "id": "Q1939923",
   "title": "体细胞核移植克隆技术",
-  "children_status": "error",
+  "children_status": "pending",
   "children": [],
   "source_provider": "wikidata",
   "source_relation": "subclass",
   "source_url": "https://www.wikidata.org/wiki/Q1939923",
-  "quality_score": 85,
+  "quality_score": 97,
   "quality_reasons": [
     "qid",
     "zh_label",
     "good_title_length",
-    "relation:subclass",
-    "fetch_error"
+    "relation:subclass"
   ],
   "quality_version": 3,
   "review_status": "approved",
-  "updated_at": "2026-12-08T09:11:10Z",
-  "last_checked_at": "2026-12-08T09:11:10Z",
-  "last_fetch_source": "wikipedia",
+  "updated_at": "2026-12-13T11:00:21Z",
+  "last_checked_at": "2026-12-13T11:00:21Z",
+  "last_fetch_source": "wikidata",
   "last_fetch_sources": [
-    "wikipedia"
+    "wikidata"
   ],
   "source_checked": {
     "wikidata_api": "2026-12-06T05:01:29Z",
-    "wikipedia": "2026-12-07T05:27:03Z"
+    "wikipedia": "2026-12-07T05:27:03Z",
+    "wikidata": "2026-12-13T11:00:21Z"
   },
   "source_no_children": {
     "wikidata_api": "2026-12-06T05:01:29Z",
-    "wikipedia": "2026-12-07T05:27:03Z"
+    "wikipedia": "2026-12-07T05:27:03Z",
+    "wikidata": "2026-12-13T11:00:21Z"
   },
-  "is_leaf": false,
-  "last_error": "dbpedia: <urlopen error [Errno 104] Connection reset by peer>"
+  "is_leaf": false
 }

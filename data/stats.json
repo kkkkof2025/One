@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:08:13Z",
+  "generated_at": "2026-12-13T11:00:21Z",
   "total_nodes": 1589,
   "last_added_nodes": 0,
   "last_request_count": 5,
@@ -35,22 +35,22 @@
     "candidate_count": 1581,
     "source_progress_counts": {
       "4": 29,
-      "2": 65,
+      "2": 64,
       "1": 2,
-      "0": 1287,
-      "3": 198
+      "0": 1286,
+      "3": 200
     },
     "next_source_counts": {
-      "conceptnet": 289,
-      "wikidata": 4,
+      "conceptnet": 291,
+      "wikidata": 3,
       "wikipedia": 688,
-      "wikidata_api": 600
+      "wikidata_api": 599
     },
     "available_next_source_counts": {
-      "conceptnet": 289,
-      "wikidata": 4,
+      "conceptnet": 291,
+      "wikidata": 3,
       "wikipedia": 688,
-      "wikidata_api": 600
+      "wikidata_api": 599
     },
     "blocked_by_cooldown": 0,
     "scheduler": "priority-source-round-robin-v1",
@@ -73,24 +73,24 @@
         "depth": 3
       },
       {
-        "scan_key": "id:Q213843",
-        "title": "乌班图",
+        "scan_key": "id:Q2164782",
+        "title": "二级预防",
         "next_source": "wikidata",
         "source_progress": 2,
         "priority": 131.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q2164782",
-        "title": "二级预防",
+        "scan_key": "id:Q2245907",
+        "title": "火藥味",
         "next_source": "wikipedia",
         "source_progress": 1,
         "priority": 131.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q2245907",
-        "title": "火藥味",
+        "scan_key": "id:Q2327432",
+        "title": "基督教人道主義",
         "next_source": "wikidata_api",
         "source_progress": 0,
         "priority": 131.0,
@@ -126,24 +126,24 @@
           "depth": 3
         },
         {
-          "scan_key": "id:Q213843",
-          "title": "乌班图",
+          "scan_key": "id:Q2164782",
+          "title": "二级预防",
           "next_source": "wikidata",
           "source_progress": 2,
           "priority": 131.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q2164782",
-          "title": "二级预防",
+          "scan_key": "id:Q2245907",
+          "title": "火藥味",
           "next_source": "wikipedia",
           "source_progress": 1,
           "priority": 131.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q2245907",
-          "title": "火藥味",
+          "scan_key": "id:Q2327432",
+          "title": "基督教人道主義",
           "next_source": "wikidata_api",
           "source_progress": 0,
           "priority": 131.0,
@@ -166,26 +166,26 @@
     "added_nodes": 18,
     "requests": 40,
     "added_per_request": 0.45,
-    "zero_growth_streak": 1,
+    "zero_growth_streak": 2,
     "last_productive_run_at": "2026-12-11T13:00:17Z",
     "source_request_counts": {
       "conceptnet": 8,
-      "wikidata": 13,
+      "wikidata": 14,
       "wikipedia": 8,
       "wikidata_api": 8,
-      "dbpedia": 3
+      "dbpedia": 2
     },
     "source_outcome_counts": {
       "conceptnet": {
         "transient_error_requests": 8
       },
       "wikidata": {
-        "rate_limited_requests": 4,
+        "rate_limited_requests": 3,
         "children_returned_requests": 6,
         "productive_requests": 5,
         "added_nodes": 17,
-        "no_children_requests": 3,
-        "unchanged_requests": 4,
+        "no_children_requests": 5,
+        "unchanged_requests": 6,
         "duplicate_requests": 1
       },
       "wikipedia": {
@@ -200,16 +200,16 @@
         "added_nodes": 1
       },
       "dbpedia": {
-        "failed_requests": 2,
         "no_children_requests": 1,
-        "unchanged_requests": 1
+        "unchanged_requests": 1,
+        "failed_requests": 1
       }
     }
   },
   "max_sources_per_node": 1,
   "last_stop_reason": "",
   "end_node_count": 0,
-  "history_entries": 236,
+  "history_entries": 237,
   "history_file": "growth_history.json",
   "end_nodes_file": "end_nodes.json",
   "scan_state_file": "scan_state.json",
