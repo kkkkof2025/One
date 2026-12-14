@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-13T11:00:21Z",
+  "generated_at": "2026-12-14T11:45:44Z",
   "total_nodes": 1589,
   "last_added_nodes": 0,
   "last_request_count": 5,
   "last_scanned_nodes": 1743,
   "last_candidate_nodes": 1581,
-  "last_unchanged_requests": 4,
-  "last_failed_requests": 0,
+  "last_unchanged_requests": 2,
+  "last_failed_requests": 1,
   "last_end_nodes_marked": 0,
   "last_source_request_counts": {
     "conceptnet": 1,
-    "wikidata": 2,
+    "wikidata": 1,
     "wikipedia": 1,
-    "wikidata_api": 1
+    "wikidata_api": 1,
+    "dbpedia": 1
   },
   "last_source_outcome_counts": {
     "conceptnet": {
       "transient_error_requests": 1
     },
     "wikidata": {
-      "no_children_requests": 2,
-      "unchanged_requests": 2
+      "rate_limited_requests": 1
     },
     "wikipedia": {
       "no_children_requests": 1,
@@ -29,28 +29,31 @@
     "wikidata_api": {
       "no_children_requests": 1,
       "unchanged_requests": 1
+    },
+    "dbpedia": {
+      "failed_requests": 1
     }
   },
   "last_candidate_source_summary": {
     "candidate_count": 1581,
     "source_progress_counts": {
       "4": 29,
-      "2": 64,
+      "2": 63,
       "1": 2,
-      "0": 1286,
-      "3": 200
+      "0": 1285,
+      "3": 202
     },
     "next_source_counts": {
-      "conceptnet": 291,
-      "wikidata": 3,
+      "conceptnet": 293,
+      "wikidata": 2,
       "wikipedia": 688,
-      "wikidata_api": 599
+      "wikidata_api": 598
     },
     "available_next_source_counts": {
-      "conceptnet": 291,
-      "wikidata": 3,
+      "conceptnet": 293,
+      "wikidata": 2,
       "wikipedia": 688,
-      "wikidata_api": 599
+      "wikidata_api": 598
     },
     "blocked_by_cooldown": 0,
     "scheduler": "priority-source-round-robin-v1",
@@ -73,24 +76,24 @@
         "depth": 3
       },
       {
-        "scan_key": "id:Q2164782",
-        "title": "二级预防",
+        "scan_key": "id:Q2245907",
+        "title": "火藥味",
         "next_source": "wikidata",
         "source_progress": 2,
         "priority": 131.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q2245907",
-        "title": "火藥味",
+        "scan_key": "id:Q2327432",
+        "title": "基督教人道主義",
         "next_source": "wikipedia",
         "source_progress": 1,
         "priority": 131.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q2327432",
-        "title": "基督教人道主義",
+        "scan_key": "id:Q2343294",
+        "title": "發泡劑",
         "next_source": "wikidata_api",
         "source_progress": 0,
         "priority": 131.0,
@@ -126,24 +129,24 @@
           "depth": 3
         },
         {
-          "scan_key": "id:Q2164782",
-          "title": "二级预防",
+          "scan_key": "id:Q2245907",
+          "title": "火藥味",
           "next_source": "wikidata",
           "source_progress": 2,
           "priority": 131.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q2245907",
-          "title": "火藥味",
+          "scan_key": "id:Q2327432",
+          "title": "基督教人道主義",
           "next_source": "wikipedia",
           "source_progress": 1,
           "priority": 131.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q2327432",
-          "title": "基督教人道主義",
+          "scan_key": "id:Q2343294",
+          "title": "發泡劑",
           "next_source": "wikidata_api",
           "source_progress": 0,
           "priority": 131.0,
@@ -166,7 +169,7 @@
     "added_nodes": 18,
     "requests": 40,
     "added_per_request": 0.45,
-    "zero_growth_streak": 2,
+    "zero_growth_streak": 3,
     "last_productive_run_at": "2026-12-11T13:00:17Z",
     "source_request_counts": {
       "conceptnet": 8,
@@ -180,10 +183,10 @@
         "transient_error_requests": 8
       },
       "wikidata": {
-        "rate_limited_requests": 3,
         "children_returned_requests": 6,
         "productive_requests": 5,
         "added_nodes": 17,
+        "rate_limited_requests": 3,
         "no_children_requests": 5,
         "unchanged_requests": 6,
         "duplicate_requests": 1
@@ -193,23 +196,21 @@
         "unchanged_requests": 8
       },
       "wikidata_api": {
-        "no_children_requests": 7,
-        "unchanged_requests": 7,
         "children_returned_requests": 1,
         "productive_requests": 1,
-        "added_nodes": 1
+        "added_nodes": 1,
+        "no_children_requests": 7,
+        "unchanged_requests": 7
       },
       "dbpedia": {
-        "no_children_requests": 1,
-        "unchanged_requests": 1,
-        "failed_requests": 1
+        "failed_requests": 2
       }
     }
   },
   "max_sources_per_node": 1,
   "last_stop_reason": "",
   "end_node_count": 0,
-  "history_entries": 237,
+  "history_entries": 238,
   "history_file": "growth_history.json",
   "end_nodes_file": "end_nodes.json",
   "scan_state_file": "scan_state.json",

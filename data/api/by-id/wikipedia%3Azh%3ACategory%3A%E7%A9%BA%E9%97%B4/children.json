@@ -87,13 +87,14 @@
       "source_provider": "wikipedia",
       "source_relation": "wikipedia_category",
       "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%8B%95%E4%BD%9C",
-      "children_status": "loaded",
+      "children_status": "error",
       "is_leaf": false,
-      "quality_score": 89,
+      "quality_score": 73,
       "quality_version": 3,
       "review_status": "approved",
-      "updated_at": "2026-12-01T13:19:25Z",
-      "last_checked_at": "2026-12-01T13:19:25Z",
+      "updated_at": "2026-12-14T11:45:43Z",
+      "last_checked_at": "2026-12-14T11:45:43Z",
+      "last_error": "dbpedia: <urlopen error [Errno 104] Connection reset by peer>",
       "last_fetch_source": "wikipedia",
       "last_fetch_sources": [
         "wikipedia"

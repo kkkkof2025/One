@@ -4,7 +4,7 @@
   "node": {
     "id": "wikipedia:zh:Category:動作",
     "title": "動作",
-    "children_status": "loaded",
+    "children_status": "error",
     "children": [
       {
         "title": "直線運動",
@@ -115,19 +115,19 @@
     "source_relation": "wikipedia_category",
     "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%8B%95%E4%BD%9C",
     "source_page_id": 1244768,
-    "quality_score": 89,
+    "quality_score": 73,
     "quality_reasons": [
       "external_id",
       "zh_label",
       "good_title_length",
       "relation:wikipedia_category",
-      "loaded",
+      "fetch_error",
       "has_children"
     ],
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-12-01T13:19:25Z",
-    "last_checked_at": "2026-12-01T13:19:25Z",
+    "updated_at": "2026-12-14T11:45:43Z",
+    "last_checked_at": "2026-12-14T11:45:43Z",
     "last_fetch_source": "wikipedia",
     "last_fetch_sources": [
       "wikipedia"
@@ -135,6 +135,7 @@
     "source_checked": {
       "wikipedia": "2026-12-01T13:19:25Z"
     },
-    "is_leaf": false
+    "is_leaf": false,
+    "last_error": "dbpedia: <urlopen error [Errno 104] Connection reset by peer>"
   }
 }
