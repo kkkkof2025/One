@@ -67,7 +67,19 @@
         "source_url": "https://www.wikidata.org/wiki/Q23582986",
         "quality_score": 97,
         "quality_version": 3,
-        "review_status": "approved"
+        "review_status": "approved",
+        "updated_at": "2026-12-15T17:47:04Z",
+        "last_checked_at": "2026-12-15T17:47:04Z",
+        "last_fetch_source": "wikidata_api",
+        "last_fetch_sources": [
+          "wikidata_api"
+        ],
+        "source_no_children": {
+          "wikidata_api": "2026-12-15T17:47:04Z"
+        },
+        "source_checked": {
+          "wikidata_api": "2026-12-15T17:47:04Z"
+        }
       },
       {
         "title": "火藥味",
@@ -81,19 +93,21 @@
         "quality_score": 97,
         "quality_version": 3,
         "review_status": "approved",
-        "updated_at": "2026-12-13T10:59:13Z",
-        "last_checked_at": "2026-12-13T10:59:13Z",
-        "last_fetch_source": "wikipedia",
+        "updated_at": "2026-12-15T17:47:04Z",
+        "last_checked_at": "2026-12-15T17:47:04Z",
+        "last_fetch_source": "wikidata",
         "last_fetch_sources": [
-          "wikipedia"
+          "wikidata"
         ],
         "source_no_children": {
           "wikidata_api": "2026-12-12T13:07:09Z",
-          "wikipedia": "2026-12-13T10:59:13Z"
+          "wikipedia": "2026-12-13T10:59:13Z",
+          "wikidata": "2026-12-15T17:47:04Z"
         },
         "source_checked": {
           "wikidata_api": "2026-12-12T13:07:09Z",
-          "wikipedia": "2026-12-13T10:59:13Z"
+          "wikipedia": "2026-12-13T10:59:13Z",
+          "wikidata": "2026-12-15T17:47:04Z"
         }
       },
       {

@@ -1,6 +1,6 @@
 {
   "endpoint": "nextSchedule",
-  "generated_at": "2026-12-14T11:45:44Z",
+  "generated_at": "2026-12-15T17:48:03Z",
   "source": "getScanState.json",
   "request_limit": 5,
   "selection_limit": 5,
@@ -30,16 +30,16 @@
       "depth": 4
     },
     {
-      "scan_key": "id:Q2327432",
-      "title": "基督教人道主義",
+      "scan_key": "id:Q2343294",
+      "title": "發泡劑",
       "next_source": "wikipedia",
       "source_progress": 1,
       "priority": 131.0,
       "depth": 4
     },
     {
-      "scan_key": "id:Q2343294",
-      "title": "發泡劑",
+      "scan_key": "id:Q23582986",
+      "title": "二次有機氣溶膠",
       "next_source": "wikidata_api",
       "source_progress": 0,
       "priority": 131.0,
