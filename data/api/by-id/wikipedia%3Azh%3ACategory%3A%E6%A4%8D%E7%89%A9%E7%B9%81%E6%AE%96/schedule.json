@@ -1,6 +1,6 @@
 {
   "endpoint": "schedule",
-  "generated_at": "2026-12-15T17:48:03Z",
+  "generated_at": "2026-12-16T10:42:19Z",
   "id": "wikipedia:zh:Category:植物繁殖",
   "source": "nodes/植物繁殖-39eb05f0281c.json",
   "node": {
@@ -52,9 +52,9 @@
     "conceptnet": {
       "source": "conceptnet",
       "reason": "transient_error",
-      "occurred_at": "2026-12-15T17:46:57Z",
+      "occurred_at": "2026-12-16T10:41:13Z",
       "retry_after_seconds": 600,
-      "cooldown_until": "2026-12-15T17:56:57Z",
+      "cooldown_until": "2026-12-16T10:51:13Z",
       "last_error": "HTTP Error 502: Bad Gateway"
     }
   },
