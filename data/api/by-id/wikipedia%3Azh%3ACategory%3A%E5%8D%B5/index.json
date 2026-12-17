@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:卵",
+  "source": "nodes/卵-6350e6a8daba.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/卵-6350e6a8daba.json",
+  "legacy_children": "../../children/nodes/卵-6350e6a8daba.json"
+}

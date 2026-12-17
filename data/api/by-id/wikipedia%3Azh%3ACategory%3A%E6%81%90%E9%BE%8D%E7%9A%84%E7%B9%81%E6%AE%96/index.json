@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:恐龍的繁殖",
+  "source": "nodes/恐龍的繁殖-b3f6f9740778.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/恐龍的繁殖-b3f6f9740778.json",
+  "legacy_children": "../../children/nodes/恐龍的繁殖-b3f6f9740778.json"
+}

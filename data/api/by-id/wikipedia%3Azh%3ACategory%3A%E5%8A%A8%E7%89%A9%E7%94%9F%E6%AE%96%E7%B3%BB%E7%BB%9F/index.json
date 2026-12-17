@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:动物生殖系统",
+  "source": "nodes/动物生殖系统-4101c09f280b.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/动物生殖系统-4101c09f280b.json",
+  "legacy_children": "../../children/nodes/动物生殖系统-4101c09f280b.json"
+}

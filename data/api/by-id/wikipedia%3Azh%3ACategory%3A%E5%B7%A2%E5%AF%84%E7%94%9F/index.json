@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:巢寄生",
+  "source": "nodes/巢寄生-b50809e990cb.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/巢寄生-b50809e990cb.json",
+  "legacy_children": "../../children/nodes/巢寄生-b50809e990cb.json"
+}

@@ -1,6 +1,6 @@
 {
   "endpoint": "nextSchedule",
-  "generated_at": "2026-12-16T10:42:19Z",
+  "generated_at": "2026-12-17T04:01:15Z",
   "source": "getScanState.json",
   "request_limit": 5,
   "selection_limit": 5,
@@ -22,24 +22,24 @@
       "depth": 3
     },
     {
-      "scan_key": "id:Q2343294",
-      "title": "發泡劑",
+      "scan_key": "id:Q23582986",
+      "title": "二次有機氣溶膠",
       "next_source": "wikidata",
       "source_progress": 2,
       "priority": 131.0,
       "depth": 4
     },
     {
-      "scan_key": "id:Q23582986",
-      "title": "二次有機氣溶膠",
+      "scan_key": "id:Q23925154",
+      "title": "山泥",
       "next_source": "wikipedia",
       "source_progress": 1,
       "priority": 131.0,
       "depth": 4
     },
     {
-      "scan_key": "id:Q23925154",
-      "title": "山泥",
+      "scan_key": "id:Q23937546",
+      "title": "實射影線",
       "next_source": "wikidata_api",
       "source_progress": 0,
       "priority": 131.0,

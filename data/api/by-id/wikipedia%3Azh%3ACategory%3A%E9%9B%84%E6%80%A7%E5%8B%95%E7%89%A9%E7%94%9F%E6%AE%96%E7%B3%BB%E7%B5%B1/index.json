@@ -1,0 +1,10 @@
+{
+  "endpoint": "index",
+  "id": "wikipedia:zh:Category:雄性動物生殖系統",
+  "source": "nodes/雄性動物生殖系統-4a724e7157de.json",
+  "node": "node.json",
+  "children": "children.json",
+  "schedule": "schedule.json",
+  "legacy_node": "../../nodes/雄性動物生殖系統-4a724e7157de.json",
+  "legacy_children": "../../children/nodes/雄性動物生殖系統-4a724e7157de.json"
+}
