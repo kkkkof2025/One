@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17T04:01:15Z",
+  "updated_at": "2026-12-18T03:23:59Z",
   "fetch_strategy_version": 8,
   "scan_order": "priority-depth-first-source-round-robin-v1",
-  "last_scan_key": "id:wikipedia:zh:Category:動物生殖",
-  "last_scan_title": "動物生殖",
-  "candidate_count": 1581,
+  "last_scan_key": "id:Q23925154",
+  "last_scan_title": "山泥",
+  "candidate_count": 1588,
   "selected_count": 6,
   "request_count": 5,
   "max_requests": 5,
@@ -25,8 +25,9 @@
   "source_request_counts": {
     "conceptnet": 1,
     "wikidata": 1,
-    "wikipedia": 2,
-    "wikidata_api": 1
+    "wikipedia": 1,
+    "wikidata_api": 1,
+    "dbpedia": 1
   },
   "source_outcome_counts": {
     "conceptnet": {
@@ -37,12 +38,13 @@
     },
     "wikipedia": {
       "no_children_requests": 1,
-      "unchanged_requests": 1,
-      "children_returned_requests": 1,
-      "productive_requests": 1,
-      "added_nodes": 9
+      "unchanged_requests": 1
     },
     "wikidata_api": {
+      "no_children_requests": 1,
+      "unchanged_requests": 1
+    },
+    "dbpedia": {
       "no_children_requests": 1,
       "unchanged_requests": 1
     }
@@ -51,40 +53,40 @@
     "conceptnet": {
       "source": "conceptnet",
       "reason": "transient_error",
-      "occurred_at": "2026-12-17T04:01:09Z",
+      "occurred_at": "2026-12-18T03:23:58Z",
       "retry_after_seconds": 600,
-      "cooldown_until": "2026-12-17T04:11:09Z",
+      "cooldown_until": "2026-12-18T03:33:58Z",
       "last_error": "HTTP Error 502: Bad Gateway"
     },
     "wikidata": {
       "source": "wikidata",
       "reason": "rate_limited",
-      "occurred_at": "2026-12-17T04:01:09Z",
+      "occurred_at": "2026-12-18T03:23:58Z",
       "retry_after_seconds": 1000,
-      "cooldown_until": "2026-12-17T04:17:49Z",
+      "cooldown_until": "2026-12-18T03:40:38Z",
       "last_error": "HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)"
     }
   },
   "candidate_source_summary": {
-    "candidate_count": 1581,
+    "candidate_count": 1588,
     "source_progress_counts": {
       "4": 29,
-      "2": 64,
-      "1": 1,
-      "0": 1282,
+      "2": 65,
+      "1": 2,
+      "0": 1287,
       "3": 205
     },
     "next_source_counts": {
       "conceptnet": 297,
-      "wikidata": 1,
-      "wikipedia": 688,
-      "wikidata_api": 595
+      "wikidata": 3,
+      "wikipedia": 694,
+      "wikidata_api": 594
     },
     "available_next_source_counts": {
       "conceptnet": 297,
-      "wikidata": 1,
-      "wikipedia": 688,
-      "wikidata_api": 595
+      "wikidata": 3,
+      "wikipedia": 694,
+      "wikidata_api": 594
     },
     "blocked_by_cooldown": 0,
     "scheduler": "priority-source-round-robin-v1",
@@ -115,16 +117,16 @@
         "depth": 4
       },
       {
-        "scan_key": "id:Q23925154",
-        "title": "山泥",
+        "scan_key": "id:Q23937546",
+        "title": "實射影線",
         "next_source": "wikipedia",
         "source_progress": 1,
         "priority": 131.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q23937546",
-        "title": "實射影線",
+        "scan_key": "id:Q2405495",
+        "title": "领地行为",
         "next_source": "wikidata_api",
         "source_progress": 0,
         "priority": 131.0,
@@ -168,16 +170,16 @@
           "depth": 4
         },
         {
-          "scan_key": "id:Q23925154",
-          "title": "山泥",
+          "scan_key": "id:Q23937546",
+          "title": "實射影線",
           "next_source": "wikipedia",
           "source_progress": 1,
           "priority": 131.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q23937546",
-          "title": "實射影線",
+          "scan_key": "id:Q2405495",
+          "title": "领地行为",
           "next_source": "wikidata_api",
           "source_progress": 0,
           "priority": 131.0,

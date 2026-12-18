@@ -1,6 +1,6 @@
 {
   "endpoint": "nextSchedule",
-  "generated_at": "2026-12-17T04:01:15Z",
+  "generated_at": "2026-12-18T03:23:59Z",
   "source": "getScanState.json",
   "request_limit": 5,
   "selection_limit": 5,
@@ -30,16 +30,16 @@
       "depth": 4
     },
     {
-      "scan_key": "id:Q23925154",
-      "title": "山泥",
+      "scan_key": "id:Q23937546",
+      "title": "實射影線",
       "next_source": "wikipedia",
       "source_progress": 1,
       "priority": 131.0,
       "depth": 4
     },
     {
-      "scan_key": "id:Q23937546",
-      "title": "實射影線",
+      "scan_key": "id:Q2405495",
+      "title": "领地行为",
       "next_source": "wikidata_api",
       "source_progress": 0,
       "priority": 131.0,
