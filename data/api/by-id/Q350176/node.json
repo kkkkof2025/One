@@ -122,17 +122,19 @@
         "quality_score": 97,
         "quality_version": 3,
         "review_status": "approved",
-        "updated_at": "2026-12-19T03:18:16Z",
-        "last_checked_at": "2026-12-19T03:18:16Z",
-        "last_fetch_source": "wikidata_api",
+        "updated_at": "2026-12-20T02:59:06Z",
+        "last_checked_at": "2026-12-20T02:59:06Z",
+        "last_fetch_source": "wikipedia",
         "last_fetch_sources": [
-          "wikidata_api"
+          "wikipedia"
         ],
         "source_no_children": {
-          "wikidata_api": "2026-12-19T03:18:16Z"
+          "wikidata_api": "2026-12-19T03:18:16Z",
+          "wikipedia": "2026-12-20T02:59:06Z"
         },
         "source_checked": {
-          "wikidata_api": "2026-12-19T03:18:16Z"
+          "wikidata_api": "2026-12-19T03:18:16Z",
+          "wikipedia": "2026-12-20T02:59:06Z"
         }
       },
       {
@@ -285,7 +287,19 @@
         "source_url": "https://www.wikidata.org/wiki/Q2468815",
         "quality_score": 97,
         "quality_version": 3,
-        "review_status": "approved"
+        "review_status": "approved",
+        "updated_at": "2026-12-20T02:59:06Z",
+        "last_checked_at": "2026-12-20T02:59:06Z",
+        "last_fetch_source": "wikidata_api",
+        "last_fetch_sources": [
+          "wikidata_api"
+        ],
+        "source_no_children": {
+          "wikidata_api": "2026-12-20T02:59:06Z"
+        },
+        "source_checked": {
+          "wikidata_api": "2026-12-20T02:59:06Z"
+        }
       },
       {
         "title": "賦形劑",

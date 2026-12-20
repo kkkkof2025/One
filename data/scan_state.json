@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T03:18:18Z",
+  "updated_at": "2026-12-20T03:00:10Z",
   "fetch_strategy_version": 8,
   "scan_order": "priority-depth-first-source-round-robin-v1",
-  "last_scan_key": "id:Q23582986",
-  "last_scan_title": "二次有機氣溶膠",
+  "last_scan_key": "id:Q23925154",
+  "last_scan_title": "山泥",
   "candidate_count": 1588,
   "selected_count": 6,
   "request_count": 5,
@@ -24,16 +24,17 @@
   ],
   "source_request_counts": {
     "conceptnet": 1,
-    "wikidata": 1,
+    "wikidata": 2,
     "wikipedia": 1,
-    "wikidata_api": 1,
-    "dbpedia": 1
+    "wikidata_api": 1
   },
   "source_outcome_counts": {
     "conceptnet": {
       "transient_error_requests": 1
     },
     "wikidata": {
+      "no_children_requests": 1,
+      "unchanged_requests": 1,
       "rate_limited_requests": 1
     },
     "wikipedia": {
@@ -43,27 +44,23 @@
     "wikidata_api": {
       "no_children_requests": 1,
       "unchanged_requests": 1
-    },
-    "dbpedia": {
-      "no_children_requests": 1,
-      "unchanged_requests": 1
     }
   },
   "source_cooldowns": {
     "conceptnet": {
       "source": "conceptnet",
       "reason": "transient_error",
-      "occurred_at": "2026-12-19T03:18:16Z",
+      "occurred_at": "2026-12-20T02:59:05Z",
       "retry_after_seconds": 600,
-      "cooldown_until": "2026-12-19T03:28:16Z",
+      "cooldown_until": "2026-12-20T03:09:05Z",
       "last_error": "HTTP Error 502: Bad Gateway"
     },
     "wikidata": {
       "source": "wikidata",
       "reason": "rate_limited",
-      "occurred_at": "2026-12-19T03:18:16Z",
+      "occurred_at": "2026-12-20T03:00:10Z",
       "retry_after_seconds": 1000,
-      "cooldown_until": "2026-12-19T03:34:56Z",
+      "cooldown_until": "2026-12-20T03:16:50Z",
       "last_error": "HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)"
     }
   },
@@ -71,22 +68,22 @@
     "candidate_count": 1588,
     "source_progress_counts": {
       "4": 29,
-      "3": 206,
+      "3": 207,
       "1": 2,
-      "0": 1286,
+      "0": 1285,
       "2": 65
     },
     "next_source_counts": {
       "conceptnet": 297,
-      "wikidata": 4,
+      "wikidata": 5,
       "wikipedia": 694,
-      "wikidata_api": 593
+      "wikidata_api": 592
     },
     "available_next_source_counts": {
       "conceptnet": 297,
-      "wikidata": 4,
+      "wikidata": 5,
       "wikipedia": 694,
-      "wikidata_api": 593
+      "wikidata_api": 592
     },
     "blocked_by_cooldown": 0,
     "scheduler": "priority-source-round-robin-v1",
@@ -109,24 +106,24 @@
         "depth": 3
       },
       {
-        "scan_key": "id:Q23925154",
-        "title": "山泥",
+        "scan_key": "id:Q23582986",
+        "title": "二次有機氣溶膠",
         "next_source": "wikidata",
         "source_progress": 3,
         "priority": 131.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q2405495",
-        "title": "领地行为",
+        "scan_key": "id:Q2426326",
+        "title": "捕捉劑",
         "next_source": "wikipedia",
         "source_progress": 1,
         "priority": 131.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q2426326",
-        "title": "捕捉劑",
+        "scan_key": "id:Q2468815",
+        "title": "缓蚀剂",
         "next_source": "wikidata_api",
         "source_progress": 0,
         "priority": 131.0,
@@ -162,24 +159,24 @@
           "depth": 3
         },
         {
-          "scan_key": "id:Q23925154",
-          "title": "山泥",
+          "scan_key": "id:Q23582986",
+          "title": "二次有機氣溶膠",
           "next_source": "wikidata",
           "source_progress": 3,
           "priority": 131.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q2405495",
-          "title": "领地行为",
+          "scan_key": "id:Q2426326",
+          "title": "捕捉劑",
           "next_source": "wikipedia",
           "source_progress": 1,
           "priority": 131.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q2426326",
-          "title": "捕捉劑",
+          "scan_key": "id:Q2468815",
+          "title": "缓蚀剂",
           "next_source": "wikidata_api",
           "source_progress": 0,
           "priority": 131.0,
