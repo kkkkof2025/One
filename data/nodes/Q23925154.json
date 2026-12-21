@@ -1,30 +1,99 @@
 {
   "id": "Q23925154",
   "title": "山泥",
-  "children_status": "pending",
-  "children": [],
+  "children_status": "loaded",
+  "children": [
+    {
+      "title": "木浆",
+      "data_source": "nodes/Q672506.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q672506",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q672506",
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "污泥",
+      "data_source": "nodes/Q1172703.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q1172703",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q1172703",
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "灌浆",
+      "data_source": "nodes/Q4580104.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q4580104",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q4580104",
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "煤漿",
+      "data_source": "nodes/Q5137841.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q5137841",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q5137841",
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "面糊",
+      "data_source": "nodes/Q29493.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q29493",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q29493",
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    }
+  ],
   "source_provider": "wikidata",
   "source_relation": "subclass",
   "source_url": "https://www.wikidata.org/wiki/Q23925154",
-  "quality_score": 97,
+  "quality_score": 100,
   "quality_reasons": [
     "qid",
     "zh_label",
     "good_title_length",
-    "relation:subclass"
+    "relation:subclass",
+    "loaded",
+    "has_children"
   ],
   "quality_version": 3,
   "review_status": "approved",
-  "updated_at": "2026-12-18T03:23:59Z",
-  "last_checked_at": "2026-12-18T03:23:59Z",
-  "last_fetch_source": "dbpedia",
+  "updated_at": "2026-12-21T03:20:18Z",
+  "last_checked_at": "2026-12-21T03:20:18Z",
+  "last_fetch_source": "wikidata",
   "last_fetch_sources": [
-    "dbpedia"
+    "wikidata"
   ],
   "source_checked": {
     "wikidata_api": "2026-12-16T10:41:14Z",
     "wikipedia": "2026-12-17T04:01:10Z",
-    "dbpedia": "2026-12-18T03:23:59Z"
+    "dbpedia": "2026-12-18T03:23:59Z",
+    "wikidata": "2026-12-21T03:20:18Z"
   },
   "source_no_children": {
     "wikidata_api": "2026-12-16T10:41:14Z",

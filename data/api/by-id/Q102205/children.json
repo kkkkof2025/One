@@ -132,22 +132,22 @@
     },
     {
       "title": "山泥",
-      "children_count": 0,
+      "children_count": 5,
       "id": "Q23925154",
       "data_source": "nodes/Q23925154.json",
       "source_provider": "wikidata",
       "source_relation": "subclass",
       "source_url": "https://www.wikidata.org/wiki/Q23925154",
-      "children_status": "pending",
+      "children_status": "loaded",
       "is_leaf": false,
-      "quality_score": 97,
+      "quality_score": 100,
       "quality_version": 3,
       "review_status": "approved",
-      "updated_at": "2026-12-18T03:23:59Z",
-      "last_checked_at": "2026-12-18T03:23:59Z",
-      "last_fetch_source": "dbpedia",
+      "updated_at": "2026-12-21T03:20:18Z",
+      "last_checked_at": "2026-12-21T03:20:18Z",
+      "last_fetch_source": "wikidata",
       "last_fetch_sources": [
-        "dbpedia"
+        "wikidata"
       ],
       "source_no_children": {
         "wikidata_api": "2026-12-16T10:41:14Z",
@@ -157,7 +157,8 @@
       "source_checked": {
         "wikidata_api": "2026-12-16T10:41:14Z",
         "wikipedia": "2026-12-17T04:01:10Z",
-        "dbpedia": "2026-12-18T03:23:59Z"
+        "dbpedia": "2026-12-18T03:23:59Z",
+        "wikidata": "2026-12-21T03:20:18Z"
       }
     },
     {

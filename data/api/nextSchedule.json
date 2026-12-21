@@ -1,6 +1,6 @@
 {
   "endpoint": "nextSchedule",
-  "generated_at": "2026-12-20T03:00:10Z",
+  "generated_at": "2026-12-21T03:21:24Z",
   "source": "getScanState.json",
   "request_limit": 5,
   "selection_limit": 5,
@@ -22,24 +22,24 @@
       "depth": 3
     },
     {
-      "scan_key": "id:Q23582986",
-      "title": "二次有機氣溶膠",
+      "scan_key": "id:Q23925154",
+      "title": "山泥",
       "next_source": "wikidata",
       "source_progress": 3,
       "priority": 131.0,
       "depth": 4
     },
     {
-      "scan_key": "id:Q2426326",
-      "title": "捕捉劑",
+      "scan_key": "id:Q2468815",
+      "title": "缓蚀剂",
       "next_source": "wikipedia",
       "source_progress": 1,
       "priority": 131.0,
       "depth": 4
     },
     {
-      "scan_key": "id:Q2468815",
-      "title": "缓蚀剂",
+      "scan_key": "id:Q25110691",
+      "title": "多组学",
       "next_source": "wikidata_api",
       "source_progress": 0,
       "priority": 131.0,
