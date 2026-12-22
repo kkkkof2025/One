@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-21T03:21:28Z",
+  "generated_at": "2026-12-22T04:59:38Z",
   "threshold": 45,
   "limit": 200,
-  "total_candidates": 176,
+  "total_candidates": 177,
   "suppressed_items": 0,
   "decision_file": "review_decisions.json",
-  "total_items": 176,
+  "total_items": 177,
   "reason_distribution": {
-    "total_items": 176,
+    "total_items": 177,
     "categories": [
       {
         "key": "non_zh_label",
         "label": "缺少中文标签",
-        "count": 87,
+        "count": 88,
         "sample_review_keys": [
           "location:nodes/L1331482-S1.json",
           "location:nodes/L1370098-S1.json",
@@ -100,11 +100,11 @@
     "raw_reasons": [
       {
         "reason": "good_title_length",
-        "count": 172
+        "count": 173
       },
       {
         "reason": "qid",
-        "count": 171
+        "count": 172
       },
       {
         "reason": "missing_relation",
@@ -116,7 +116,7 @@
       },
       {
         "reason": "non_zh_label",
-        "count": 87
+        "count": 88
       },
       {
         "reason": "fetch_error",
@@ -124,7 +124,7 @@
       },
       {
         "reason": "relation:has_part",
-        "count": 50
+        "count": 51
       },
       {
         "reason": "duplicate_id:2",
@@ -195,7 +195,7 @@
       {
         "status": "pending",
         "label": "待扩展",
-        "count": 113
+        "count": 114
       },
       {
         "status": "error",
@@ -3282,6 +3282,29 @@
       "priority": 43.0,
       "suggested_action": "补齐中文标题，或暂时标记为人工维护。",
       "review_key": "id:Q1080238",
+      "primary_reason": "non_zh_label",
+      "primary_reason_label": "缺少中文标签"
+    },
+    {
+      "title": "leaf litter",
+      "children_status": "pending",
+      "quality_score": 67,
+      "review_status": "approved",
+      "quality_reasons": [
+        "qid",
+        "non_zh_label",
+        "good_title_length",
+        "relation:has_part"
+      ],
+      "id": "Q99972571",
+      "source_provider": "wikidata_api",
+      "source_relation": "has_part",
+      "source_url": "https://www.wikidata.org/wiki/Q99972571",
+      "path": "万物 / 宇宙 / 物质 / 有機物質 / 落葉層 / leaf litter",
+      "location": "nodes/Q99972571.json",
+      "priority": 43.0,
+      "suggested_action": "补齐中文标题，或暂时标记为人工维护。",
+      "review_key": "id:Q99972571",
       "primary_reason": "non_zh_label",
       "primary_reason_label": "缺少中文标签"
     },

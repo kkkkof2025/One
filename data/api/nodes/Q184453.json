@@ -1,0 +1,22 @@
+{
+  "endpoint": "node",
+  "source": "nodes/Q184453.json",
+  "node": {
+    "id": "Q184453",
+    "title": "树皮",
+    "children_status": "pending",
+    "children": [],
+    "source_provider": "wikidata_api",
+    "source_relation": "has_part",
+    "source_url": "https://www.wikidata.org/wiki/Q184453",
+    "quality_score": 93,
+    "quality_reasons": [
+      "qid",
+      "zh_label",
+      "good_title_length",
+      "relation:has_part"
+    ],
+    "quality_version": 3,
+    "review_status": "approved"
+  }
+}

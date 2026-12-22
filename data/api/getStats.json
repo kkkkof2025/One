@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T03:21:23Z",
-  "total_nodes": 1601,
-  "last_added_nodes": 5,
+  "generated_at": "2026-12-22T04:59:33Z",
+  "total_nodes": 1605,
+  "last_added_nodes": 4,
   "last_request_count": 5,
-  "last_scanned_nodes": 1752,
-  "last_candidate_nodes": 1588,
-  "last_unchanged_requests": 2,
+  "last_scanned_nodes": 1757,
+  "last_candidate_nodes": 1593,
+  "last_unchanged_requests": 3,
   "last_failed_requests": 0,
   "last_end_nodes_marked": 0,
   "last_source_request_counts": {
@@ -19,40 +19,39 @@
       "transient_error_requests": 1
     },
     "wikidata": {
-      "children_returned_requests": 1,
-      "productive_requests": 1,
-      "added_nodes": 5,
-      "rate_limited_requests": 1
+      "no_children_requests": 2,
+      "unchanged_requests": 2
     },
     "wikipedia": {
       "no_children_requests": 1,
       "unchanged_requests": 1
     },
     "wikidata_api": {
-      "no_children_requests": 1,
-      "unchanged_requests": 1
+      "children_returned_requests": 1,
+      "productive_requests": 1,
+      "added_nodes": 4
     }
   },
   "last_candidate_source_summary": {
-    "candidate_count": 1588,
+    "candidate_count": 1593,
     "source_progress_counts": {
-      "4": 30,
-      "3": 206,
+      "4": 31,
+      "2": 67,
       "1": 2,
-      "0": 1284,
-      "2": 66
+      "0": 1288,
+      "3": 205
     },
     "next_source_counts": {
-      "conceptnet": 298,
+      "conceptnet": 299,
       "wikidata": 5,
       "wikipedia": 694,
-      "wikidata_api": 591
+      "wikidata_api": 595
     },
     "available_next_source_counts": {
-      "conceptnet": 298,
+      "conceptnet": 299,
       "wikidata": 5,
       "wikipedia": 694,
-      "wikidata_api": 591
+      "wikidata_api": 595
     },
     "blocked_by_cooldown": 0,
     "scheduler": "priority-source-round-robin-v1",
@@ -75,24 +74,24 @@
         "depth": 3
       },
       {
-        "scan_key": "id:Q23925154",
-        "title": "山泥",
+        "scan_key": "id:Q23937546",
+        "title": "實射影線",
         "next_source": "wikidata",
-        "source_progress": 3,
-        "priority": 131.0,
-        "depth": 4
-      },
-      {
-        "scan_key": "id:Q2468815",
-        "title": "缓蚀剂",
-        "next_source": "wikipedia",
-        "source_progress": 1,
+        "source_progress": 2,
         "priority": 131.0,
         "depth": 4
       },
       {
         "scan_key": "id:Q25110691",
         "title": "多组学",
+        "next_source": "wikipedia",
+        "source_progress": 1,
+        "priority": 131.0,
+        "depth": 4
+      },
+      {
+        "scan_key": "id:Q2512035",
+        "title": "落葉層",
         "next_source": "wikidata_api",
         "source_progress": 0,
         "priority": 131.0,
@@ -128,24 +127,24 @@
           "depth": 3
         },
         {
-          "scan_key": "id:Q23925154",
-          "title": "山泥",
+          "scan_key": "id:Q23937546",
+          "title": "實射影線",
           "next_source": "wikidata",
-          "source_progress": 3,
-          "priority": 131.0,
-          "depth": 4
-        },
-        {
-          "scan_key": "id:Q2468815",
-          "title": "缓蚀剂",
-          "next_source": "wikipedia",
-          "source_progress": 1,
+          "source_progress": 2,
           "priority": 131.0,
           "depth": 4
         },
         {
           "scan_key": "id:Q25110691",
           "title": "多组学",
+          "next_source": "wikipedia",
+          "source_progress": 1,
+          "priority": 131.0,
+          "depth": 4
+        },
+        {
+          "scan_key": "id:Q2512035",
+          "title": "落葉層",
           "next_source": "wikidata_api",
           "source_progress": 0,
           "priority": 131.0,
@@ -165,26 +164,26 @@
   "growth_efficiency_summary": {
     "window_runs": 8,
     "window_limit": 8,
-    "added_nodes": 14,
+    "added_nodes": 18,
     "requests": 40,
-    "added_per_request": 0.35,
+    "added_per_request": 0.45,
     "zero_growth_streak": 0,
-    "last_productive_run_at": "2026-12-21T03:21:23Z",
+    "last_productive_run_at": "2026-12-22T04:59:33Z",
     "source_request_counts": {
       "conceptnet": 8,
-      "wikidata": 12,
+      "wikidata": 13,
       "wikipedia": 9,
       "wikidata_api": 8,
-      "dbpedia": 3
+      "dbpedia": 2
     },
     "source_outcome_counts": {
       "conceptnet": {
         "transient_error_requests": 8
       },
       "wikidata": {
-        "rate_limited_requests": 6,
-        "no_children_requests": 5,
-        "unchanged_requests": 5,
+        "no_children_requests": 7,
+        "unchanged_requests": 7,
+        "rate_limited_requests": 5,
         "children_returned_requests": 1,
         "productive_requests": 1,
         "added_nodes": 5
@@ -197,11 +196,13 @@
         "added_nodes": 9
       },
       "wikidata_api": {
-        "no_children_requests": 8,
-        "unchanged_requests": 8
+        "no_children_requests": 7,
+        "unchanged_requests": 7,
+        "children_returned_requests": 1,
+        "productive_requests": 1,
+        "added_nodes": 4
       },
       "dbpedia": {
-        "failed_requests": 1,
         "no_children_requests": 2,
         "unchanged_requests": 2
       }
@@ -210,7 +211,7 @@
   "max_sources_per_node": 1,
   "last_stop_reason": "",
   "end_node_count": 0,
-  "history_entries": 245,
+  "history_entries": 246,
   "history_file": "growth_history.json",
   "end_nodes_file": "end_nodes.json",
   "scan_state_file": "scan_state.json",
