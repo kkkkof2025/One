@@ -1,6 +1,6 @@
 {
   "endpoint": "nextSchedule",
-  "generated_at": "2026-12-23T04:12:46Z",
+  "generated_at": "2026-12-24T04:20:04Z",
   "source": "getScanState.json",
   "request_limit": 5,
   "selection_limit": 5,
@@ -22,24 +22,24 @@
       "depth": 3
     },
     {
-      "scan_key": "id:Q2426326",
-      "title": "捕捉劑",
+      "scan_key": "id:Q2468815",
+      "title": "缓蚀剂",
       "next_source": "wikidata",
-      "source_progress": 2,
+      "source_progress": 3,
       "priority": 131.0,
-      "depth": 4
-    },
-    {
-      "scan_key": "id:Q2512035",
-      "title": "落葉層",
-      "next_source": "wikipedia",
-      "source_progress": 1,
-      "priority": 126.0,
       "depth": 4
     },
     {
       "scan_key": "id:Q2624927",
       "title": "易感个体",
+      "next_source": "wikipedia",
+      "source_progress": 1,
+      "priority": 131.0,
+      "depth": 4
+    },
+    {
+      "scan_key": "id:Q284220",
+      "title": "醫源病",
       "next_source": "wikidata_api",
       "source_progress": 0,
       "priority": 131.0,

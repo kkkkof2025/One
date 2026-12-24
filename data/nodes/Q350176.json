@@ -110,20 +110,20 @@
     {
       "title": "捕捉劑",
       "data_source": "nodes/Q2426326.json",
-      "children_status": "pending",
+      "children_status": "loaded",
       "is_leaf": false,
       "id": "Q2426326",
       "source_provider": "wikidata",
       "source_relation": "subclass",
       "source_url": "https://www.wikidata.org/wiki/Q2426326",
-      "quality_score": 97,
+      "quality_score": 100,
       "quality_version": 3,
       "review_status": "approved",
-      "updated_at": "2026-12-20T02:59:06Z",
-      "last_checked_at": "2026-12-20T02:59:06Z",
-      "last_fetch_source": "wikipedia",
+      "updated_at": "2026-12-24T04:20:04Z",
+      "last_checked_at": "2026-12-24T04:20:04Z",
+      "last_fetch_source": "wikidata",
       "last_fetch_sources": [
-        "wikipedia"
+        "wikidata"
       ],
       "source_no_children": {
         "wikidata_api": "2026-12-19T03:18:16Z",
@@ -131,7 +131,8 @@
       },
       "source_checked": {
         "wikidata_api": "2026-12-19T03:18:16Z",
-        "wikipedia": "2026-12-20T02:59:06Z"
+        "wikipedia": "2026-12-20T02:59:06Z",
+        "wikidata": "2026-12-24T04:20:04Z"
       }
     },
     {
@@ -276,20 +277,20 @@
     {
       "title": "缓蚀剂",
       "data_source": "nodes/Q2468815.json",
-      "children_status": "pending",
+      "children_status": "loaded",
       "is_leaf": false,
       "id": "Q2468815",
       "source_provider": "wikidata",
       "source_relation": "subclass",
       "source_url": "https://www.wikidata.org/wiki/Q2468815",
-      "quality_score": 97,
+      "quality_score": 100,
       "quality_version": 3,
       "review_status": "approved",
-      "updated_at": "2026-12-23T04:12:46Z",
-      "last_checked_at": "2026-12-23T04:12:46Z",
-      "last_fetch_source": "dbpedia",
+      "updated_at": "2026-12-24T04:18:59Z",
+      "last_checked_at": "2026-12-24T04:18:59Z",
+      "last_fetch_source": "wikidata",
       "last_fetch_sources": [
-        "dbpedia"
+        "wikidata"
       ],
       "source_no_children": {
         "wikidata_api": "2026-12-20T02:59:06Z",
@@ -299,7 +300,8 @@
       "source_checked": {
         "wikidata_api": "2026-12-20T02:59:06Z",
         "wikipedia": "2026-12-21T03:20:19Z",
-        "dbpedia": "2026-12-23T04:12:46Z"
+        "dbpedia": "2026-12-23T04:12:46Z",
+        "wikidata": "2026-12-24T04:18:59Z"
       }
     },
     {

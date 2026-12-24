@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23T04:12:46Z",
+  "updated_at": "2026-12-24T04:20:04Z",
   "fetch_strategy_version": 8,
   "scan_order": "priority-depth-first-source-round-robin-v1",
-  "last_scan_key": "id:Q2468815",
-  "last_scan_title": "缓蚀剂",
+  "last_scan_key": "id:Q2426326",
+  "last_scan_title": "捕捉劑",
   "candidate_count": 1597,
   "selected_count": 6,
   "request_count": 5,
@@ -20,21 +20,23 @@
   "available_sources": [
     "wikidata_api",
     "wikipedia",
+    "wikidata",
     "dbpedia"
   ],
   "source_request_counts": {
     "conceptnet": 1,
-    "wikidata": 1,
+    "wikidata": 2,
     "wikipedia": 1,
-    "wikidata_api": 1,
-    "dbpedia": 1
+    "wikidata_api": 1
   },
   "source_outcome_counts": {
     "conceptnet": {
       "transient_error_requests": 1
     },
     "wikidata": {
-      "rate_limited_requests": 1
+      "children_returned_requests": 2,
+      "productive_requests": 2,
+      "added_nodes": 4
     },
     "wikipedia": {
       "no_children_requests": 1,
@@ -43,50 +45,38 @@
     "wikidata_api": {
       "no_children_requests": 1,
       "unchanged_requests": 1
-    },
-    "dbpedia": {
-      "no_children_requests": 1,
-      "unchanged_requests": 1
     }
   },
   "source_cooldowns": {
     "conceptnet": {
       "source": "conceptnet",
       "reason": "transient_error",
-      "occurred_at": "2026-12-23T04:12:40Z",
+      "occurred_at": "2026-12-24T04:18:59Z",
       "retry_after_seconds": 600,
-      "cooldown_until": "2026-12-23T04:22:40Z",
+      "cooldown_until": "2026-12-24T04:28:59Z",
       "last_error": "HTTP Error 502: Bad Gateway"
-    },
-    "wikidata": {
-      "source": "wikidata",
-      "reason": "rate_limited",
-      "occurred_at": "2026-12-23T04:12:40Z",
-      "retry_after_seconds": 1000,
-      "cooldown_until": "2026-12-23T04:29:20Z",
-      "last_error": "HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)"
     }
   },
   "candidate_source_summary": {
     "candidate_count": 1597,
     "source_progress_counts": {
       "4": 31,
-      "2": 66,
+      "3": 208,
       "1": 2,
-      "0": 1291,
-      "3": 207
+      "0": 1290,
+      "2": 66
     },
     "next_source_counts": {
       "conceptnet": 301,
-      "wikidata": 4,
+      "wikidata": 5,
       "wikipedia": 694,
-      "wikidata_api": 598
+      "wikidata_api": 597
     },
     "available_next_source_counts": {
       "conceptnet": 301,
-      "wikidata": 4,
+      "wikidata": 5,
       "wikipedia": 694,
-      "wikidata_api": 598
+      "wikidata_api": 597
     },
     "blocked_by_cooldown": 0,
     "scheduler": "priority-source-round-robin-v1",
@@ -109,24 +99,24 @@
         "depth": 3
       },
       {
-        "scan_key": "id:Q2426326",
-        "title": "捕捉劑",
+        "scan_key": "id:Q2468815",
+        "title": "缓蚀剂",
         "next_source": "wikidata",
-        "source_progress": 2,
+        "source_progress": 3,
         "priority": 131.0,
-        "depth": 4
-      },
-      {
-        "scan_key": "id:Q2512035",
-        "title": "落葉層",
-        "next_source": "wikipedia",
-        "source_progress": 1,
-        "priority": 126.0,
         "depth": 4
       },
       {
         "scan_key": "id:Q2624927",
         "title": "易感个体",
+        "next_source": "wikipedia",
+        "source_progress": 1,
+        "priority": 131.0,
+        "depth": 4
+      },
+      {
+        "scan_key": "id:Q284220",
+        "title": "醫源病",
         "next_source": "wikidata_api",
         "source_progress": 0,
         "priority": 131.0,
@@ -162,24 +152,24 @@
           "depth": 3
         },
         {
-          "scan_key": "id:Q2426326",
-          "title": "捕捉劑",
+          "scan_key": "id:Q2468815",
+          "title": "缓蚀剂",
           "next_source": "wikidata",
-          "source_progress": 2,
+          "source_progress": 3,
           "priority": 131.0,
-          "depth": 4
-        },
-        {
-          "scan_key": "id:Q2512035",
-          "title": "落葉層",
-          "next_source": "wikipedia",
-          "source_progress": 1,
-          "priority": 126.0,
           "depth": 4
         },
         {
           "scan_key": "id:Q2624927",
           "title": "易感个体",
+          "next_source": "wikipedia",
+          "source_progress": 1,
+          "priority": 131.0,
+          "depth": 4
+        },
+        {
+          "scan_key": "id:Q284220",
+          "title": "醫源病",
           "next_source": "wikidata_api",
           "source_progress": 0,
           "priority": 131.0,

@@ -1,29 +1,72 @@
 {
   "id": "Q2426326",
   "title": "捕捉劑",
-  "children_status": "pending",
-  "children": [],
+  "children_status": "loaded",
+  "children": [
+    {
+      "title": "吸气剂",
+      "data_source": "nodes/Q935396.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q935396",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q935396",
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "干燥剂",
+      "data_source": "nodes/Q13221746.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q13221746",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q13221746",
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "脫氧劑",
+      "data_source": "nodes/Q2822041.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "Q2822041",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q2822041",
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    }
+  ],
   "source_provider": "wikidata",
   "source_relation": "subclass",
   "source_url": "https://www.wikidata.org/wiki/Q2426326",
-  "quality_score": 97,
+  "quality_score": 100,
   "quality_reasons": [
     "qid",
     "zh_label",
     "good_title_length",
-    "relation:subclass"
+    "relation:subclass",
+    "loaded",
+    "has_children"
   ],
   "quality_version": 3,
   "review_status": "approved",
-  "updated_at": "2026-12-20T02:59:06Z",
-  "last_checked_at": "2026-12-20T02:59:06Z",
-  "last_fetch_source": "wikipedia",
+  "updated_at": "2026-12-24T04:20:04Z",
+  "last_checked_at": "2026-12-24T04:20:04Z",
+  "last_fetch_source": "wikidata",
   "last_fetch_sources": [
-    "wikipedia"
+    "wikidata"
   ],
   "source_checked": {
     "wikidata_api": "2026-12-19T03:18:16Z",
-    "wikipedia": "2026-12-20T02:59:06Z"
+    "wikipedia": "2026-12-20T02:59:06Z",
+    "wikidata": "2026-12-24T04:20:04Z"
   },
   "source_no_children": {
     "wikidata_api": "2026-12-19T03:18:16Z",
