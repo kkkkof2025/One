@@ -316,19 +316,21 @@
       "quality_score": 97,
       "quality_version": 3,
       "review_status": "approved",
-      "updated_at": "2026-12-24T04:18:59Z",
-      "last_checked_at": "2026-12-24T04:18:59Z",
-      "last_fetch_source": "wikipedia",
+      "updated_at": "2026-12-26T03:57:55Z",
+      "last_checked_at": "2026-12-26T03:57:55Z",
+      "last_fetch_source": "wikidata",
       "last_fetch_sources": [
-        "wikipedia"
+        "wikidata"
       ],
       "source_no_children": {
         "wikidata_api": "2026-12-23T04:12:40Z",
-        "wikipedia": "2026-12-24T04:18:59Z"
+        "wikipedia": "2026-12-24T04:18:59Z",
+        "wikidata": "2026-12-26T03:57:55Z"
       },
       "source_checked": {
         "wikidata_api": "2026-12-23T04:12:40Z",
-        "wikipedia": "2026-12-24T04:18:59Z"
+        "wikipedia": "2026-12-24T04:18:59Z",
+        "wikidata": "2026-12-26T03:57:55Z"
       }
     },
     {
@@ -465,20 +467,20 @@
     {
       "title": "醫源病",
       "data_source": "nodes/Q284220.json",
-      "children_status": "pending",
+      "children_status": "loaded",
       "is_leaf": false,
       "id": "Q284220",
       "source_provider": "wikidata",
       "source_relation": "subclass",
       "source_url": "https://www.wikidata.org/wiki/Q284220",
-      "quality_score": 97,
+      "quality_score": 100,
       "quality_version": 3,
       "review_status": "approved",
-      "updated_at": "2026-12-25T03:59:20Z",
-      "last_checked_at": "2026-12-25T03:59:20Z",
-      "last_fetch_source": "wikipedia",
+      "updated_at": "2026-12-26T03:59:00Z",
+      "last_checked_at": "2026-12-26T03:59:00Z",
+      "last_fetch_source": "wikidata",
       "last_fetch_sources": [
-        "wikipedia"
+        "wikidata"
       ],
       "source_no_children": {
         "wikidata_api": "2026-12-24T04:18:59Z",
@@ -486,7 +488,8 @@
       },
       "source_checked": {
         "wikidata_api": "2026-12-24T04:18:59Z",
-        "wikipedia": "2026-12-25T03:59:20Z"
+        "wikipedia": "2026-12-25T03:59:20Z",
+        "wikidata": "2026-12-26T03:59:00Z"
       }
     },
     {

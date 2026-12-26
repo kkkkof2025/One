@@ -3,21 +3,21 @@
   "source": "nodes/Q284220.json",
   "node": {
     "title": "醫源病",
-    "children_count": 0,
+    "children_count": 4,
     "id": "Q284220",
     "source_provider": "wikidata",
     "source_relation": "subclass",
     "source_url": "https://www.wikidata.org/wiki/Q284220",
-    "children_status": "pending",
+    "children_status": "loaded",
     "is_leaf": false,
-    "quality_score": 97,
+    "quality_score": 100,
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-12-25T03:59:20Z",
-    "last_checked_at": "2026-12-25T03:59:20Z",
-    "last_fetch_source": "wikipedia",
+    "updated_at": "2026-12-26T03:59:00Z",
+    "last_checked_at": "2026-12-26T03:59:00Z",
+    "last_fetch_source": "wikidata",
     "last_fetch_sources": [
-      "wikipedia"
+      "wikidata"
     ],
     "source_no_children": {
       "wikidata_api": "2026-12-24T04:18:59Z",
@@ -25,9 +25,67 @@
     },
     "source_checked": {
       "wikidata_api": "2026-12-24T04:18:59Z",
-      "wikipedia": "2026-12-25T03:59:20Z"
+      "wikipedia": "2026-12-25T03:59:20Z",
+      "wikidata": "2026-12-26T03:59:00Z"
     }
   },
-  "children": [],
-  "child_count": 0
+  "children": [
+    {
+      "title": "不良反应",
+      "children_count": 0,
+      "id": "Q2047938",
+      "data_source": "nodes/Q2047938.json",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q2047938",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "医源性损伤",
+      "children_count": 0,
+      "id": "Q103151356",
+      "data_source": "nodes/Q103151356.json",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q103151356",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "反应原性",
+      "children_count": 0,
+      "id": "Q7300322",
+      "data_source": "nodes/Q7300322.json",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q7300322",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    },
+    {
+      "title": "药物不良反应",
+      "children_count": 0,
+      "id": "Q45959",
+      "data_source": "nodes/Q45959.json",
+      "source_provider": "wikidata",
+      "source_relation": "subclass",
+      "source_url": "https://www.wikidata.org/wiki/Q45959",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 97,
+      "quality_version": 3,
+      "review_status": "approved"
+    }
+  ],
+  "child_count": 4
 }

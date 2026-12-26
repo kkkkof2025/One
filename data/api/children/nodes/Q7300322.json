@@ -1,0 +1,18 @@
+{
+  "endpoint": "children",
+  "source": "nodes/Q7300322.json",
+  "node": {
+    "title": "反应原性",
+    "children_count": 0,
+    "id": "Q7300322",
+    "source_provider": "wikidata",
+    "source_relation": "subclass",
+    "source_url": "https://www.wikidata.org/wiki/Q7300322",
+    "children_status": "pending",
+    "quality_score": 97,
+    "quality_version": 3,
+    "review_status": "approved"
+  },
+  "children": [],
+  "child_count": 0
+}

@@ -1,6 +1,6 @@
 {
   "endpoint": "nextSchedule",
-  "generated_at": "2026-12-25T04:00:25Z",
+  "generated_at": "2026-12-26T03:59:01Z",
   "source": "getScanState.json",
   "request_limit": 5,
   "selection_limit": 5,
@@ -22,24 +22,24 @@
       "depth": 3
     },
     {
-      "scan_key": "id:Q25110691",
-      "title": "多组学",
+      "scan_key": "id:Q2624927",
+      "title": "易感个体",
       "next_source": "wikidata",
       "source_progress": 2,
       "priority": 131.0,
       "depth": 4
     },
     {
-      "scan_key": "id:Q284220",
-      "title": "醫源病",
+      "scan_key": "id:Q289411",
+      "title": "序列空間",
       "next_source": "wikipedia",
       "source_progress": 1,
-      "priority": 131.0,
+      "priority": 126.0,
       "depth": 4
     },
     {
-      "scan_key": "id:Q289411",
-      "title": "序列空間",
+      "scan_key": "id:Q28969293",
+      "title": "生物材料",
       "next_source": "wikidata_api",
       "source_progress": 0,
       "priority": 131.0,

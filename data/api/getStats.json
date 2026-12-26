@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T04:00:25Z",
-  "total_nodes": 1610,
-  "last_added_nodes": 1,
+  "generated_at": "2026-12-26T03:59:00Z",
+  "total_nodes": 1614,
+  "last_added_nodes": 4,
   "last_request_count": 5,
-  "last_scanned_nodes": 1765,
-  "last_candidate_nodes": 1601,
-  "last_unchanged_requests": 2,
+  "last_scanned_nodes": 1766,
+  "last_candidate_nodes": 1602,
+  "last_unchanged_requests": 3,
   "last_failed_requests": 0,
   "last_end_nodes_marked": 0,
   "last_source_request_counts": {
@@ -21,35 +21,36 @@
     "wikidata": {
       "no_children_requests": 1,
       "unchanged_requests": 1,
-      "rate_limited_requests": 1
+      "children_returned_requests": 1,
+      "productive_requests": 1,
+      "added_nodes": 4
     },
     "wikipedia": {
       "no_children_requests": 1,
       "unchanged_requests": 1
     },
     "wikidata_api": {
-      "children_returned_requests": 1,
-      "productive_requests": 1,
-      "added_nodes": 1
+      "no_children_requests": 1,
+      "unchanged_requests": 1
     }
   },
   "last_candidate_source_summary": {
-    "candidate_count": 1601,
+    "candidate_count": 1602,
     "source_progress_counts": {
       "4": 32,
       "2": 66,
       "1": 2,
       "0": 1293,
-      "3": 208
+      "3": 209
     },
     "next_source_counts": {
-      "conceptnet": 303,
+      "conceptnet": 304,
       "wikidata": 4,
       "wikipedia": 694,
       "wikidata_api": 600
     },
     "available_next_source_counts": {
-      "conceptnet": 303,
+      "conceptnet": 304,
       "wikidata": 4,
       "wikipedia": 694,
       "wikidata_api": 600
@@ -75,24 +76,24 @@
         "depth": 3
       },
       {
-        "scan_key": "id:Q25110691",
-        "title": "多组学",
+        "scan_key": "id:Q2624927",
+        "title": "易感个体",
         "next_source": "wikidata",
         "source_progress": 2,
         "priority": 131.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q284220",
-        "title": "醫源病",
+        "scan_key": "id:Q289411",
+        "title": "序列空間",
         "next_source": "wikipedia",
         "source_progress": 1,
-        "priority": 131.0,
+        "priority": 126.0,
         "depth": 4
       },
       {
-        "scan_key": "id:Q289411",
-        "title": "序列空間",
+        "scan_key": "id:Q28969293",
+        "title": "生物材料",
         "next_source": "wikidata_api",
         "source_progress": 0,
         "priority": 131.0,
@@ -128,24 +129,24 @@
           "depth": 3
         },
         {
-          "scan_key": "id:Q25110691",
-          "title": "多组学",
+          "scan_key": "id:Q2624927",
+          "title": "易感个体",
           "next_source": "wikidata",
           "source_progress": 2,
           "priority": 131.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q284220",
-          "title": "醫源病",
+          "scan_key": "id:Q289411",
+          "title": "序列空間",
           "next_source": "wikipedia",
           "source_progress": 1,
-          "priority": 131.0,
+          "priority": 126.0,
           "depth": 4
         },
         {
-          "scan_key": "id:Q289411",
-          "title": "序列空間",
+          "scan_key": "id:Q28969293",
+          "title": "生物材料",
           "next_source": "wikidata_api",
           "source_progress": 0,
           "priority": 131.0,
@@ -165,29 +166,29 @@
   "growth_efficiency_summary": {
     "window_runs": 8,
     "window_limit": 8,
-    "added_nodes": 14,
+    "added_nodes": 18,
     "requests": 40,
-    "added_per_request": 0.35,
+    "added_per_request": 0.45,
     "zero_growth_streak": 0,
-    "last_productive_run_at": "2026-12-25T04:00:25Z",
+    "last_productive_run_at": "2026-12-26T03:59:00Z",
     "source_request_counts": {
       "conceptnet": 8,
-      "wikidata": 13,
+      "wikidata": 14,
       "wikipedia": 8,
       "wikidata_api": 8,
-      "dbpedia": 3
+      "dbpedia": 2
     },
     "source_outcome_counts": {
       "conceptnet": {
         "transient_error_requests": 8
       },
       "wikidata": {
-        "rate_limited_requests": 6,
-        "no_children_requests": 4,
-        "unchanged_requests": 4,
-        "children_returned_requests": 3,
-        "productive_requests": 3,
-        "added_nodes": 9
+        "rate_limited_requests": 5,
+        "no_children_requests": 5,
+        "unchanged_requests": 5,
+        "children_returned_requests": 4,
+        "productive_requests": 4,
+        "added_nodes": 13
       },
       "wikipedia": {
         "no_children_requests": 8,
@@ -201,15 +202,15 @@
         "added_nodes": 5
       },
       "dbpedia": {
-        "no_children_requests": 3,
-        "unchanged_requests": 3
+        "no_children_requests": 2,
+        "unchanged_requests": 2
       }
     }
   },
   "max_sources_per_node": 1,
   "last_stop_reason": "",
   "end_node_count": 0,
-  "history_entries": 249,
+  "history_entries": 250,
   "history_file": "growth_history.json",
   "end_nodes_file": "end_nodes.json",
   "scan_state_file": "scan_state.json",

@@ -1,0 +1,22 @@
+{
+  "endpoint": "node",
+  "source": "nodes/Q45959.json",
+  "node": {
+    "id": "Q45959",
+    "title": "药物不良反应",
+    "children_status": "pending",
+    "children": [],
+    "source_provider": "wikidata",
+    "source_relation": "subclass",
+    "source_url": "https://www.wikidata.org/wiki/Q45959",
+    "quality_score": 97,
+    "quality_reasons": [
+      "qid",
+      "zh_label",
+      "good_title_length",
+      "relation:subclass"
+    ],
+    "quality_version": 3,
+    "review_status": "approved"
+  }
+}

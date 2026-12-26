@@ -4,29 +4,85 @@
   "node": {
     "id": "Q284220",
     "title": "醫源病",
-    "children_status": "pending",
-    "children": [],
+    "children_status": "loaded",
+    "children": [
+      {
+        "title": "不良反应",
+        "data_source": "nodes/Q2047938.json",
+        "children_status": "pending",
+        "is_leaf": false,
+        "id": "Q2047938",
+        "source_provider": "wikidata",
+        "source_relation": "subclass",
+        "source_url": "https://www.wikidata.org/wiki/Q2047938",
+        "quality_score": 97,
+        "quality_version": 3,
+        "review_status": "approved"
+      },
+      {
+        "title": "医源性损伤",
+        "data_source": "nodes/Q103151356.json",
+        "children_status": "pending",
+        "is_leaf": false,
+        "id": "Q103151356",
+        "source_provider": "wikidata",
+        "source_relation": "subclass",
+        "source_url": "https://www.wikidata.org/wiki/Q103151356",
+        "quality_score": 97,
+        "quality_version": 3,
+        "review_status": "approved"
+      },
+      {
+        "title": "反应原性",
+        "data_source": "nodes/Q7300322.json",
+        "children_status": "pending",
+        "is_leaf": false,
+        "id": "Q7300322",
+        "source_provider": "wikidata",
+        "source_relation": "subclass",
+        "source_url": "https://www.wikidata.org/wiki/Q7300322",
+        "quality_score": 97,
+        "quality_version": 3,
+        "review_status": "approved"
+      },
+      {
+        "title": "药物不良反应",
+        "data_source": "nodes/Q45959.json",
+        "children_status": "pending",
+        "is_leaf": false,
+        "id": "Q45959",
+        "source_provider": "wikidata",
+        "source_relation": "subclass",
+        "source_url": "https://www.wikidata.org/wiki/Q45959",
+        "quality_score": 97,
+        "quality_version": 3,
+        "review_status": "approved"
+      }
+    ],
     "source_provider": "wikidata",
     "source_relation": "subclass",
     "source_url": "https://www.wikidata.org/wiki/Q284220",
-    "quality_score": 97,
+    "quality_score": 100,
     "quality_reasons": [
       "qid",
       "zh_label",
       "good_title_length",
-      "relation:subclass"
+      "relation:subclass",
+      "loaded",
+      "has_children"
     ],
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-12-25T03:59:20Z",
-    "last_checked_at": "2026-12-25T03:59:20Z",
-    "last_fetch_source": "wikipedia",
+    "updated_at": "2026-12-26T03:59:00Z",
+    "last_checked_at": "2026-12-26T03:59:00Z",
+    "last_fetch_source": "wikidata",
     "last_fetch_sources": [
-      "wikipedia"
+      "wikidata"
     ],
     "source_checked": {
       "wikidata_api": "2026-12-24T04:18:59Z",
-      "wikipedia": "2026-12-25T03:59:20Z"
+      "wikipedia": "2026-12-25T03:59:20Z",
+      "wikidata": "2026-12-26T03:59:00Z"
     },
     "source_no_children": {
       "wikidata_api": "2026-12-24T04:18:59Z",
