@@ -1,28 +1,45 @@
 {
   "id": "Q28969293",
   "title": "生物材料",
-  "children_status": "pending",
-  "children": [],
+  "children_status": "loaded",
+  "children": [
+    {
+      "title": "天然纤维",
+      "data_source": "nodes/天然纤维-78be57aed1c2.json",
+      "children_status": "pending",
+      "is_leaf": false,
+      "id": "wikipedia:zh:Category:天然纤维",
+      "source_provider": "wikipedia",
+      "source_relation": "wikipedia_category",
+      "source_url": "https://zh.wikipedia.org/wiki/Category:%E5%A4%A9%E7%84%B6%E7%BA%A4%E7%BB%B4",
+      "quality_score": 75,
+      "quality_version": 3,
+      "review_status": "approved"
+    }
+  ],
   "source_provider": "wikidata",
   "source_relation": "subclass",
   "source_url": "https://www.wikidata.org/wiki/Q28969293",
-  "quality_score": 97,
+  "quality_score": 100,
   "quality_reasons": [
     "qid",
     "zh_label",
     "good_title_length",
-    "relation:subclass"
+    "relation:subclass",
+    "loaded",
+    "has_children"
   ],
   "quality_version": 3,
   "review_status": "approved",
-  "updated_at": "2026-12-26T03:57:56Z",
-  "last_checked_at": "2026-12-26T03:57:56Z",
-  "last_fetch_source": "wikidata_api",
+  "updated_at": "2026-12-27T03:40:02Z",
+  "last_checked_at": "2026-12-27T03:40:02Z",
+  "last_fetch_source": "wikipedia",
   "last_fetch_sources": [
-    "wikidata_api"
+    "wikipedia"
   ],
   "source_checked": {
-    "wikidata_api": "2026-12-26T03:57:56Z"
+    "wikidata_api": "2026-12-26T03:57:56Z",
+    "wikipedia": "2026-12-27T03:40:02Z"
   },
   "source_no_children": {
     "wikidata_api": "2026-12-26T03:57:56Z"
