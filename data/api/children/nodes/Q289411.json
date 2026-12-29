@@ -3,7 +3,7 @@
   "source": "nodes/Q289411.json",
   "node": {
     "title": "序列空間",
-    "children_count": 1,
+    "children_count": 2,
     "id": "Q289411",
     "source_provider": "wikidata",
     "source_relation": "subclass",
@@ -13,11 +13,11 @@
     "quality_score": 100,
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-12-27T03:40:22Z",
-    "last_checked_at": "2026-12-27T03:40:22Z",
-    "last_fetch_source": "dbpedia",
+    "updated_at": "2026-12-29T05:26:21Z",
+    "last_checked_at": "2026-12-29T05:26:21Z",
+    "last_fetch_source": "wikidata",
     "last_fetch_sources": [
-      "dbpedia"
+      "wikidata"
     ],
     "source_no_children": {
       "wikipedia": "2026-12-26T03:57:55Z",
@@ -26,7 +26,8 @@
     "source_checked": {
       "wikidata_api": "2026-12-25T03:59:20Z",
       "wikipedia": "2026-12-26T03:57:55Z",
-      "dbpedia": "2026-12-27T03:40:22Z"
+      "dbpedia": "2026-12-27T03:40:22Z",
+      "wikidata": "2026-12-29T05:26:21Z"
     }
   },
   "children": [
@@ -43,7 +44,21 @@
       "quality_score": 87,
       "quality_version": 3,
       "review_status": "approved"
+    },
+    {
+      "title": "序列空间",
+      "children_count": 0,
+      "id": "Q17080087",
+      "data_source": "nodes/Q17080087.json",
+      "source_provider": "wikidata",
+      "source_relation": "instance",
+      "source_url": "https://www.wikidata.org/wiki/Q17080087",
+      "children_status": "pending",
+      "is_leaf": false,
+      "quality_score": 81,
+      "quality_version": 3,
+      "review_status": "approved"
     }
   ],
-  "child_count": 1
+  "child_count": 2
 }

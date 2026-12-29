@@ -18,6 +18,19 @@
         "quality_score": 87,
         "quality_version": 3,
         "review_status": "approved"
+      },
+      {
+        "title": "序列空间",
+        "data_source": "nodes/Q17080087.json",
+        "children_status": "pending",
+        "is_leaf": false,
+        "id": "Q17080087",
+        "source_provider": "wikidata",
+        "source_relation": "instance",
+        "source_url": "https://www.wikidata.org/wiki/Q17080087",
+        "quality_score": 81,
+        "quality_version": 3,
+        "review_status": "approved"
       }
     ],
     "source_provider": "wikidata",
@@ -34,16 +47,17 @@
     ],
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-12-27T03:40:22Z",
-    "last_checked_at": "2026-12-27T03:40:22Z",
-    "last_fetch_source": "dbpedia",
+    "updated_at": "2026-12-29T05:26:21Z",
+    "last_checked_at": "2026-12-29T05:26:21Z",
+    "last_fetch_source": "wikidata",
     "last_fetch_sources": [
-      "dbpedia"
+      "wikidata"
     ],
     "source_checked": {
       "wikidata_api": "2026-12-25T03:59:20Z",
       "wikipedia": "2026-12-26T03:57:55Z",
-      "dbpedia": "2026-12-27T03:40:22Z"
+      "dbpedia": "2026-12-27T03:40:22Z",
+      "wikidata": "2026-12-29T05:26:21Z"
     },
     "is_leaf": false,
     "source_no_children": {
