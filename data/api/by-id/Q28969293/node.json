@@ -34,18 +34,20 @@
     ],
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-12-27T03:40:02Z",
-    "last_checked_at": "2026-12-27T03:40:02Z",
-    "last_fetch_source": "wikipedia",
+    "updated_at": "2026-12-30T04:20:50Z",
+    "last_checked_at": "2026-12-30T04:20:50Z",
+    "last_fetch_source": "dbpedia",
     "last_fetch_sources": [
-      "wikipedia"
+      "dbpedia"
     ],
     "source_checked": {
       "wikidata_api": "2026-12-26T03:57:56Z",
-      "wikipedia": "2026-12-27T03:40:02Z"
+      "wikipedia": "2026-12-27T03:40:02Z",
+      "dbpedia": "2026-12-30T04:20:50Z"
     },
     "source_no_children": {
-      "wikidata_api": "2026-12-26T03:57:56Z"
+      "wikidata_api": "2026-12-26T03:57:56Z",
+      "dbpedia": "2026-12-30T04:20:50Z"
     },
     "is_leaf": false
   }

@@ -48,15 +48,24 @@
       {
         "title": "测度空间",
         "data_source": "nodes/Q3058212.json",
-        "children_status": "pending",
+        "children_status": "loaded",
         "is_leaf": false,
         "id": "Q3058212",
         "source_provider": "wikidata",
         "source_relation": "subclass",
         "source_url": "https://www.wikidata.org/wiki/Q3058212",
-        "quality_score": 97,
+        "quality_score": 100,
         "quality_version": 3,
-        "review_status": "approved"
+        "review_status": "approved",
+        "updated_at": "2026-12-30T04:20:41Z",
+        "last_checked_at": "2026-12-30T04:20:41Z",
+        "last_fetch_source": "wikidata_api",
+        "last_fetch_sources": [
+          "wikidata_api"
+        ],
+        "source_checked": {
+          "wikidata_api": "2026-12-30T04:20:41Z"
+        }
       }
     ],
     "source_provider": "wikidata",
