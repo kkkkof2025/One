@@ -1,6 +1,6 @@
 {
   "endpoint": "nextSchedule",
-  "generated_at": "2026-12-30T04:20:51Z",
+  "generated_at": "2026-12-31T04:31:35Z",
   "source": "getScanState.json",
   "request_limit": 5,
   "selection_limit": 5,
@@ -22,24 +22,24 @@
       "depth": 3
     },
     {
-      "scan_key": "id:Q29056927",
-      "title": "公共卫生紧急事件",
+      "scan_key": "id:Q28969293",
+      "title": "生物材料",
       "next_source": "wikidata",
-      "source_progress": 2,
-      "priority": 131.0,
-      "depth": 4
-    },
-    {
-      "scan_key": "id:Q2990601",
-      "title": "高風險性愛",
-      "next_source": "wikipedia",
-      "source_progress": 1,
-      "priority": 131.0,
+      "source_progress": 3,
+      "priority": 126.0,
       "depth": 4
     },
     {
       "scan_key": "id:Q3058212",
       "title": "测度空间",
+      "next_source": "wikipedia",
+      "source_progress": 1,
+      "priority": 126.0,
+      "depth": 4
+    },
+    {
+      "scan_key": "id:Q30589121",
+      "title": "地球健康",
       "next_source": "wikidata_api",
       "source_progress": 0,
       "priority": 131.0,
