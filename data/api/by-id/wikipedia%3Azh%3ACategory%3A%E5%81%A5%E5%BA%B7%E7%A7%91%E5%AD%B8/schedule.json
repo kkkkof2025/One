@@ -1,6 +1,6 @@
 {
   "endpoint": "schedule",
-  "generated_at": "2026-12-31T04:31:35Z",
+  "generated_at": "2027-01-01T04:47:49Z",
   "id": "wikipedia:zh:Category:健康科學",
   "source": "nodes/健康科學-8d702af28e37.json",
   "node": {
@@ -72,9 +72,9 @@
     "conceptnet": {
       "source": "conceptnet",
       "reason": "transient_error",
-      "occurred_at": "2026-12-31T04:31:34Z",
+      "occurred_at": "2027-01-01T04:47:43Z",
       "retry_after_seconds": 600,
-      "cooldown_until": "2026-12-31T04:41:34Z",
+      "cooldown_until": "2027-01-01T04:57:43Z",
       "last_error": "HTTP Error 502: Bad Gateway"
     }
   },

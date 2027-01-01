@@ -1,0 +1,18 @@
+{
+  "id": "Q91317956",
+  "title": "p-integrable function",
+  "children_status": "pending",
+  "children": [],
+  "source_provider": "wikidata_api",
+  "source_relation": "has_parts_of_class",
+  "source_url": "https://www.wikidata.org/wiki/Q91317956",
+  "quality_score": 61,
+  "quality_reasons": [
+    "qid",
+    "non_zh_label",
+    "good_title_length",
+    "relation:has_parts_of_class"
+  ],
+  "quality_version": 3,
+  "review_status": "approved"
+}

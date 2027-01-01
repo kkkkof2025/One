@@ -1,0 +1,18 @@
+{
+  "endpoint": "children",
+  "source": "nodes/Q91317956.json",
+  "node": {
+    "title": "p-integrable function",
+    "children_count": 0,
+    "id": "Q91317956",
+    "source_provider": "wikidata_api",
+    "source_relation": "has_parts_of_class",
+    "source_url": "https://www.wikidata.org/wiki/Q91317956",
+    "children_status": "pending",
+    "quality_score": 61,
+    "quality_version": 3,
+    "review_status": "approved"
+  },
+  "children": [],
+  "child_count": 0
+}

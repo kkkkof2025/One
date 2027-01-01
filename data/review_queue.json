@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-31T04:31:37Z",
+  "generated_at": "2027-01-01T04:47:51Z",
   "threshold": 45,
   "limit": 200,
-  "total_candidates": 177,
+  "total_candidates": 178,
   "suppressed_items": 0,
   "decision_file": "review_decisions.json",
-  "total_items": 177,
+  "total_items": 178,
   "reason_distribution": {
-    "total_items": 177,
+    "total_items": 178,
     "categories": [
       {
         "key": "non_zh_label",
         "label": "缺少中文标签",
-        "count": 88,
+        "count": 89,
         "sample_review_keys": [
           "location:nodes/L1331482-S1.json",
           "location:nodes/L1370098-S1.json",
@@ -100,23 +100,23 @@
     "raw_reasons": [
       {
         "reason": "good_title_length",
-        "count": 173
+        "count": 174
       },
       {
         "reason": "qid",
-        "count": 172
+        "count": 173
       },
       {
         "reason": "missing_relation",
         "count": 99
       },
       {
-        "reason": "zh_label",
+        "reason": "non_zh_label",
         "count": 89
       },
       {
-        "reason": "non_zh_label",
-        "count": 88
+        "reason": "zh_label",
+        "count": 89
       },
       {
         "reason": "fetch_error",
@@ -163,6 +163,10 @@
         "count": 2
       },
       {
+        "reason": "relation:has_parts_of_class",
+        "count": 2
+      },
+      {
         "reason": "broad_title",
         "count": 1
       },
@@ -172,10 +176,6 @@
       },
       {
         "reason": "external_id",
-        "count": 1
-      },
-      {
-        "reason": "relation:has_parts_of_class",
         "count": 1
       },
       {
@@ -195,7 +195,7 @@
       {
         "status": "pending",
         "label": "待扩展",
-        "count": 114
+        "count": 115
       },
       {
         "status": "error",
@@ -2753,6 +2753,29 @@
       "review_key": "id:Q4915013",
       "primary_reason": "duplicate_id",
       "primary_reason_label": "重复 ID 风险"
+    },
+    {
+      "title": "p-integrable function",
+      "children_status": "pending",
+      "quality_score": 61,
+      "review_status": "approved",
+      "quality_reasons": [
+        "qid",
+        "non_zh_label",
+        "good_title_length",
+        "relation:has_parts_of_class"
+      ],
+      "id": "Q91317956",
+      "source_provider": "wikidata_api",
+      "source_relation": "has_parts_of_class",
+      "source_url": "https://www.wikidata.org/wiki/Q91317956",
+      "path": "万物 / 宇宙 / 空间 / 函数空间 / Lp空间 / p-integrable function",
+      "location": "nodes/Q91317956.json",
+      "priority": 49.0,
+      "suggested_action": "补齐中文标题，或暂时标记为人工维护。",
+      "review_key": "id:Q91317956",
+      "primary_reason": "non_zh_label",
+      "primary_reason_label": "缺少中文标签"
     },
     {
       "title": "R136",
