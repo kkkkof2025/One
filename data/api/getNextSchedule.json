@@ -1,6 +1,6 @@
 {
   "endpoint": "nextSchedule",
-  "generated_at": "2027-01-01T04:47:49Z",
+  "generated_at": "2027-01-02T04:16:31Z",
   "source": "getScanState.json",
   "request_limit": 5,
   "selection_limit": 5,
@@ -30,16 +30,16 @@
       "depth": 4
     },
     {
-      "scan_key": "id:Q30589121",
-      "title": "地球健康",
+      "scan_key": "id:Q305936",
+      "title": "Lp空间",
       "next_source": "wikipedia",
       "source_progress": 1,
-      "priority": 131.0,
+      "priority": 126.0,
       "depth": 4
     },
     {
-      "scan_key": "id:Q305936",
-      "title": "Lp空间",
+      "scan_key": "id:Q3074474",
+      "title": "有机热载体",
       "next_source": "wikidata_api",
       "source_progress": 0,
       "priority": 131.0,

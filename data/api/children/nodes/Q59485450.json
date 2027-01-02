@@ -1,0 +1,18 @@
+{
+  "endpoint": "children",
+  "source": "nodes/Q59485450.json",
+  "node": {
+    "title": "全球突发卫生事件",
+    "children_count": 0,
+    "id": "Q59485450",
+    "source_provider": "wikidata",
+    "source_relation": "subclass",
+    "source_url": "https://www.wikidata.org/wiki/Q59485450",
+    "children_status": "pending",
+    "quality_score": 97,
+    "quality_version": 3,
+    "review_status": "approved"
+  },
+  "children": [],
+  "child_count": 0
+}

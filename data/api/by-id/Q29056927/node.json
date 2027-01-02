@@ -4,30 +4,60 @@
   "node": {
     "id": "Q29056927",
     "title": "公共卫生紧急事件",
-    "children_status": "pending",
-    "children": [],
+    "children_status": "loaded",
+    "children": [
+      {
+        "title": "2019冠状病毒病以色列疫情",
+        "data_source": "nodes/Q87070975.json",
+        "children_status": "pending",
+        "is_leaf": false,
+        "id": "Q87070975",
+        "source_provider": "wikidata",
+        "source_relation": "instance",
+        "source_url": "https://www.wikidata.org/wiki/Q87070975",
+        "quality_score": 81,
+        "quality_version": 3,
+        "review_status": "approved"
+      },
+      {
+        "title": "全球突发卫生事件",
+        "data_source": "nodes/Q59485450.json",
+        "children_status": "pending",
+        "is_leaf": false,
+        "id": "Q59485450",
+        "source_provider": "wikidata",
+        "source_relation": "subclass",
+        "source_url": "https://www.wikidata.org/wiki/Q59485450",
+        "quality_score": 97,
+        "quality_version": 3,
+        "review_status": "approved"
+      }
+    ],
     "source_provider": "wikidata",
     "source_relation": "subclass",
     "source_url": "https://www.wikidata.org/wiki/Q29056927",
-    "quality_score": 97,
+    "quality_score": 100,
     "quality_reasons": [
       "qid",
       "zh_label",
       "good_title_length",
-      "relation:subclass"
+      "relation:subclass",
+      "loaded",
+      "has_children"
     ],
     "quality_version": 3,
     "review_status": "approved",
-    "updated_at": "2026-12-31T04:31:34Z",
-    "last_checked_at": "2026-12-31T04:31:34Z",
-    "last_fetch_source": "dbpedia",
+    "updated_at": "2027-01-02T04:15:25Z",
+    "last_checked_at": "2027-01-02T04:15:25Z",
+    "last_fetch_source": "wikidata",
     "last_fetch_sources": [
-      "dbpedia"
+      "wikidata"
     ],
     "source_checked": {
       "wikidata_api": "2026-12-27T03:40:02Z",
       "wikipedia": "2026-12-28T04:01:36Z",
-      "dbpedia": "2026-12-31T04:31:34Z"
+      "dbpedia": "2026-12-31T04:31:34Z",
+      "wikidata": "2027-01-02T04:15:25Z"
     },
     "source_no_children": {
       "wikidata_api": "2026-12-27T03:40:02Z",
